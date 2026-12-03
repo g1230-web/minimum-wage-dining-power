@@ -1,0 +1,82 @@
+﻿숫자,값,단위,셀 ID,원자료
+전국 지수 2000년 1~9월,101.1867773590115,지수,national,01_minimum_raw.csv + 02_cpi_raw.csv
+전국 지수 2019년 1~9월,315.5292262162135,지수,national,01_minimum_raw.csv + 02_cpi_raw.csv
+전국 지수 2020년 1~9월,322.3486145868092,지수,national,01_minimum_raw.csv + 02_cpi_raw.csv
+전국 지수 2025년 1~9월,302.17862639659893,지수,national,01_minimum_raw.csv + 02_cpi_raw.csv
+전국 지수 2026년 1~9월,302.73607191477134,지수,national,01_minimum_raw.csv + 02_cpi_raw.csv
+최저시급 2000-01,1600.0,원/시간,inputs,01_minimum_raw.csv
+최저시급 2020-01,8590.0,원/시간,inputs,01_minimum_raw.csv
+최저시급 2026-01,10320.0,원/시간,inputs,01_minimum_raw.csv
+2000-01 전국 외식 CPI,59.952,2020=100,inputs,02_cpi_raw.csv
+2020년 1~9월 전국 평균 외식 CPI,99.85111111111111,2020=100,national,02_cpi_raw.csv
+2025년 1~9월 전국 평균 외식 CPI,124.37666666666668,2020=100,national,02_cpi_raw.csv
+2026년 1~9월 전국 평균 외식 CPI,127.73555555555556,2020=100,national,02_cpi_raw.csv
+2020→2026 구매력 차이,-19.612542672037875,지수 점,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2020→2026 구매력 변동률,-6.084264608109913,%,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2020→2025 구매력 변동률,-6.257197108188118,%,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2025→2026 구매력 변동률,0.1844754954444694,%,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2020→2026 최저시급 변동률,20.13969732246799,%,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2020→2026 평균 외식 CPI 변동률,27.926023190083015,%,national,01_minimum_raw.csv + 02_cpi_raw.csv
+2020년 구매력에 필요한 2026년 최저시급,10988.573913558646,원/시간,national,01_minimum_raw.csv + 02_cpi_raw.csv
+구매력 회복에 필요한 시급과 실제 최저시급 차이,668.5739135586464,원/시간,national,01_minimum_raw.csv + 02_cpi_raw.csv
+보완 점검 기본 비교,-6.084264608109913,%,sensitivity,01_minimum_raw.csv + 02_cpi_raw.csv
+보완 점검 기간 변경 · 1~8월,-6.05386359108847,%,sensitivity,01_minimum_raw.csv + 02_cpi_raw.csv
+보완 점검 시작 연도 변경 · 2019년,-4.054506916793743,%,sensitivity,01_minimum_raw.csv + 02_cpi_raw.csv
+보완 점검 지역 변경 · 서울,-6.091936537268761,%,sensitivity,01_minimum_raw.csv + 02_cpi_raw.csv
+보완 점검 지역 변경 · 경기,-6.531312098099118,%,sensitivity,01_minimum_raw.csv + 02_cpi_raw.csv
+충청북도 2026 구매력,284.5431737474194,지수,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+충청북도 2020→2026 구매력 변동률,-6.0174930405856975,%,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+전라남도 2026 구매력,311.14723021171426,지수,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+전라남도 2020→2026 구매력 변동률,-4.795156801577716,%,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+광주광역시 2026 구매력,302.0370377553916,지수,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+광주광역시 2020→2026 구매력 변동률,-7.175033096099737,%,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+제주특별자치도 2026 구매력,306.8956324579919,지수,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+제주특별자치도 2020→2026 구매력 변동률,-3.506872803485439,%,regions,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 경기 김밥 평균 가격,3698.8888888888887,원/줄,menus,05_food_raw.csv
+2026년 경기 김밥 최저임금 노동시간,21.50516795865633,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김밥 생활임금 노동시간,17.681113235606542,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 서울 김밥 평균 가격,3839.222222222222,원/줄,menus,05_food_raw.csv
+2026년 서울 김밥 최저임금 노동시간,22.321059431524546,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김밥 생활임금 노동시간,19.00448257844512,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 인천 김밥 평균 가격,3598.222222222222,원/줄,menus,05_food_raw.csv
+2026년 인천 김밥 최저임금 노동시간,20.919896640826874,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김밥 생활임금 노동시간,17.976131001942825,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 경기 김치찌개백반 평균 가격,8785.333333333334,원/인분,menus,05_food_raw.csv
+2026년 경기 김치찌개백반 최저임금 노동시간,51.077519379844965,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김치찌개백반 생활임금 노동시간,41.9949012109624,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 서울 김치찌개백반 평균 가격,8688.111111111111,원/인분,menus,05_food_raw.csv
+2026년 서울 김치찌개백반 최저임금 노동시간,50.51227390180878,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김치찌개백반 생활임금 노동시간,43.00690262079586,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 인천 김치찌개백반 평균 가격,8453.888888888889,원/인분,menus,05_food_raw.csv
+2026년 인천 김치찌개백반 최저임금 노동시간,49.15051679586563,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김치찌개백반 생활임금 노동시간,42.23424923674716,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 경기 자장면 평균 가격,7578.444444444444,원/인분,menus,05_food_raw.csv
+2026년 경기 자장면 최저임금 노동시간,44.06072351421189,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 자장면 생활임금 노동시간,36.225833864457194,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 서울 자장면 평균 가격,7705.222222222223,원/인분,menus,05_food_raw.csv
+2026년 서울 자장면 최저임금 노동시간,44.79780361757106,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 자장면 생활임금 노동시간,38.14151747655584,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 인천 자장면 평균 가격,7083.0,원/인분,menus,05_food_raw.csv
+2026년 인천 자장면 최저임금 노동시간,41.18023255813954,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 자장면 생활임금 노동시간,35.385512073272274,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 경기 칼국수 평균 가격,9787.111111111111,원/인분,menus,05_food_raw.csv
+2026년 경기 칼국수 최저임금 노동시간,56.90180878552971,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 칼국수 생활임금 노동시간,46.78351391544508,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 서울 칼국수 평균 가격,10016.777777777777,원/인분,menus,05_food_raw.csv
+2026년 서울 칼국수 최저임금 노동시간,58.237080103359176,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 칼국수 생활임금 노동시간,49.58391771856007,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 인천 칼국수 평균 가격,8851.555555555555,원/인분,menus,05_food_raw.csv
+2026년 인천 칼국수 최저임금 노동시간,51.462532299741596,분,menus,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 칼국수 생활임금 노동시간,44.22092700527338,분,menus,03_living_raw.csv + 05_food_raw.csv
+2026년 서울 생활시급,12121.0,원/시간,menus,03_living_raw.csv
+2026년 경기 생활시급,12552.0,원/시간,menus,03_living_raw.csv
+2026년 인천 생활시급,12010.0,원/시간,menus,03_living_raw.csv
+2025년 4월 경기 지역 환산 시급,26024.51851851852,원/시간,wages,04_regional_wage_raw.csv
+2025년 4월 경기 지역 시급 대비 최저임금,38.54057854274174,%,wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경기 지역 시급 대비 생활임금,46.69442776185421,%,wages,03_living_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 서울 지역 환산 시급,29685.300578034683,원/시간,wages,04_regional_wage_raw.csv
+2025년 4월 서울 지역 시급 대비 최저임금,33.78776635134222,%,wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 서울 지역 시급 대비 생활임금,39.679571271431705,%,wages,03_living_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 인천 지역 환산 시급,24055.056882821387,원/시간,wages,04_regional_wage_raw.csv
+2025년 4월 인천 지역 시급 대비 최저임금,41.69601447570385,%,wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 인천 지역 시급 대비 생활임금,48.347422567540946,%,wages,03_living_raw.csv + 04_regional_wage_raw.csv
