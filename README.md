@@ -21,6 +21,10 @@
 
 참가격 보관본의 월별 가격은 81개월 × 16개 지역 × 4개 메뉴 = 5,184건이다. 1~9월만 모으면 7개 연도에 4,032건이다. 김밥 한 줄과 다른 메뉴 한 인분의 구입량을 합산하지 않았다. 지역별 증감률의 중앙값에는 인구·소비 비중을 가중하지 않았다. 광주와 전남은 참가격의 별도 공표지역을 줄여 썼다. 메뉴 조합별 추이는 [연도별 구매량](data/processed/menu_jan_sep.csv)과 [월별 노동시간](data/processed/monthly_minutes.csv)에 있다.
 
+## 노트북을 읽는 순서
+
+1절에서 전국 구매력 지수를, 2절에서 수도권의 메뉴별 노동시간을 구한다. 3절에서는 16개 지역 전체와 네 메뉴를 비교한다. 4절에 보완 그림 세 장을, 5절에 계산값과 원자료 이름을 숫자 대조표로 옮기는 코드를 모았다. 그림과 CSV를 모두 재현하려면 처음부터 끝까지 실행한다.
+
 ## 실행
 
 1. [Colab에서 analysis.ipynb 열기](https://colab.research.google.com/github/g1230-web/minimum-wage-dining-power/blob/main/analysis.ipynb)를 선택한다.
