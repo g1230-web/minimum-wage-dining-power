@@ -98,3 +98,607 @@
 인천 김치찌개백반 2026년 생활시급 구매력,1.4206479595189592,인분/시간,stew,03_living_raw.csv + 05_food_raw.csv
 인천 김치찌개백반 2020→2026 가격 변화율,28.95544143319604,%,stew,05_food_raw.csv
 인천 김치찌개백반 2020→2026 최저시급 구매력 변화율,-6.836271515766135,%,stew,01_minimum_raw.csv + 05_food_raw.csv
+2021년 1~9월 전년 동기 대비 전국 최저시급 상승률,1.5133876600698537,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2021년 1~9월 전년 동기 대비 전국 외식 물가 상승률,2.3701956245966382,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2021년 1~9월 전년 동기 대비 전국 구매력 변화율,-0.8310302831417538,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2021년 1~9월 전년 동기 대비 구매력 하락 시도,16.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2021년 1~9월 전년 동기 대비 구매력 상승 시도,0.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2022년 1~9월 전년 동기 대비 전국 최저시급 상승률,5.045871559633031,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2022년 1~9월 전년 동기 대비 전국 외식 물가 상승률,7.392712726640283,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2022년 1~9월 전년 동기 대비 전국 구매력 변화율,-2.1563090272301078,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2022년 1~9월 전년 동기 대비 구매력 하락 시도,16.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2022년 1~9월 전년 동기 대비 구매력 상승 시도,0.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2023년 1~9월 전년 동기 대비 전국 최저시급 상승률,5.021834061135366,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2023년 1~9월 전년 동기 대비 전국 외식 물가 상승률,6.516392198143661,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2023년 1~9월 전년 동기 대비 전국 구매력 변화율,-1.4284089827265145,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2023년 1~9월 전년 동기 대비 구매력 하락 시도,16.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2023년 1~9월 전년 동기 대비 구매력 상승 시도,0.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2024년 1~9월 전년 동기 대비 전국 최저시급 상승률,2.494802494802495,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2024년 1~9월 전년 동기 대비 전국 외식 물가 상승률,3.1548439207488066,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2024년 1~9월 전년 동기 대비 전국 구매력 변화율,-0.6474054909831106,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2024년 1~9월 전년 동기 대비 구매력 하락 시도,14.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2024년 1~9월 전년 동기 대비 구매력 상승 시도,2.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2025년 1~9월 전년 동기 대비 전국 최저시급 상승률,1.724137931034475,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2025년 1~9월 전년 동기 대비 전국 외식 물가 상승률,3.1173138040624826,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2025년 1~9월 전년 동기 대비 전국 구매력 변화율,-1.3497189581261892,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2025년 1~9월 전년 동기 대비 구매력 하락 시도,15.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2025년 1~9월 전년 동기 대비 구매력 상승 시도,1.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 1~9월 전년 동기 대비 전국 최저시급 상승률,2.891326021934204,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 1~9월 전년 동기 대비 전국 외식 물가 상승률,2.700577993371378,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 1~9월 전년 동기 대비 전국 구매력 변화율,0.1844754954444694,%,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 1~9월 전년 동기 대비 구매력 하락 시도,4.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 1~9월 전년 동기 대비 구매력 상승 시도,12.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 구매력 상승 시도 중 2024년 수준 미만,11.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+2026년 구매력 상승 시도 중 2024년 수준 이상,1.0,곳,annual-trend,01_minimum_raw.csv + 02_cpi_raw.csv
+참가격 보관본 전체 가격,5184.0,건,all_menu_years,05_food_raw.csv
+2020~2026년 각 1~9월 가격,4032.0,건,all_menu_years,05_food_raw.csv
+지역·품목·연도별 9개월 평균,448.0,건,all_menu_years,05_food_raw.csv
+2020→2026 구매량 감소,64.0,쌍,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 구매량 동일,0.0,쌍,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 구매량 증가,0.0,쌍,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020년 평균가격이 최저시급 이하,64.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 평균가격이 최저시급 이하,64.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020→2021 구매량 감소,48.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020→2021 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020→2021 구매량 증가,16.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 평균가격이 최저시급 이하,64.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021→2022 구매량 감소,59.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021→2022 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021→2022 구매량 증가,5.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 평균가격이 최저시급 이하,63.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022→2023 구매량 감소,52.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022→2023 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022→2023 구매량 증가,12.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 평균가격이 최저시급 이하,64.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023→2024 구매량 감소,40.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023→2024 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023→2024 구매량 증가,24.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 평균가격이 최저시급 이하,62.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024→2025 구매량 감소,58.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024→2025 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024→2025 구매량 증가,6.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 평균가격이 최저시급 이하,62.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 구매량 감소,48.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 구매량 동일,0.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 구매량 증가,16.0,쌍,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+김밥 16개 지역 변화율 중앙값,-21.190480766211437,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+김밥의 구매량 감소율이 가장 큰 지역 수,14.0,곳,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+김치찌개백반 16개 지역 변화율 중앙값,-8.780634582594054,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+김치찌개백반의 구매량 감소율이 가장 큰 지역 수,1.0,곳,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+자장면 16개 지역 변화율 중앙값,-13.529151438041287,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+자장면의 구매량 감소율이 가장 큰 지역 수,1.0,곳,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+칼국수 16개 지역 변화율 중앙값,-11.04529087112876,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+칼국수의 구매량 감소율이 가장 큰 지역 수,0.0,곳,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 강원 김밥 가격 변화율,45.15883221412582,%,all_menu_changes,05_food_raw.csv
+2020→2026 강원 김밥 구매량 변화율,-17.235695899476354,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 강원 김치찌개백반 가격 변화율,27.776375567895006,%,all_menu_changes,05_food_raw.csv
+2020→2026 강원 김치찌개백반 구매량 변화율,-5.976596386840849,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 강원 자장면 가격 변화율,41.606666666666655,%,all_menu_changes,05_food_raw.csv
+2020→2026 강원 자장면 구매량 변화율,-15.159575357232724,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 강원 칼국수 가격 변화율,29.919212554554765,%,all_menu_changes,05_food_raw.csv
+2020→2026 강원 칼국수 구매량 변화율,-7.527381855074133,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경기 김밥 가격 변화율,54.61427708884863,%,all_menu_changes,05_food_raw.csv
+2020→2026 경기 김밥 구매량 변화율,-22.29715160558551,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경기 김치찌개백반 가격 변화율,37.366226546212644,%,all_menu_changes,05_food_raw.csv
+2020→2026 경기 김치찌개백반 구매량 변화율,-12.540585598709253,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경기 자장면 가격 변화율,40.18868312334285,%,all_menu_changes,05_food_raw.csv
+2020→2026 경기 자장면 구매량 변화율,-14.301429583467218,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경기 칼국수 가격 변화율,38.21217303980793,%,all_menu_changes,05_food_raw.csv
+2020→2026 경기 칼국수 구매량 변화율,-13.07589289702774,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경남 김밥 가격 변화율,40.84716900808856,%,all_menu_changes,05_food_raw.csv
+2020→2026 경남 김밥 구매량 변화율,-14.70208583633752,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경남 김치찌개백반 가격 변화율,27.156199677938808,%,all_menu_changes,05_food_raw.csv
+2020→2026 경남 김치찌개백반 구매량 변화율,-5.518018290293525,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경남 자장면 가격 변화율,42.65079365079365,%,all_menu_changes,05_food_raw.csv
+2020→2026 경남 자장면 구매량 변화율,-15.780561574324203,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경남 칼국수 가격 변화율,30.700900900900898,%,all_menu_changes,05_food_raw.csv
+2020→2026 경남 칼국수 구매량 변화율,-8.080436711328066,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경북 김밥 가격 변화율,57.10458474447757,%,all_menu_changes,05_food_raw.csv
+2020→2026 경북 김밥 구매량 변화율,-23.528840665045546,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경북 김치찌개백반 가격 변화율,33.07317558162657,%,all_menu_changes,05_food_raw.csv
+2020→2026 경북 김치찌개백반 구매량 변화율,-9.719072384520677,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경북 자장면 가격 변화율,37.49971787753628,%,all_menu_changes,05_food_raw.csv
+2020→2026 경북 자장면 구매량 변화율,-12.625495399583265,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 경북 칼국수 가격 변화율,31.32341425215348,%,all_menu_changes,05_food_raw.csv
+2020→2026 경북 칼국수 구매량 변화율,-8.516163696606071,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 광주 김밥 가격 변화율,53.6111111111111,%,all_menu_changes,05_food_raw.csv
+2020→2026 광주 김밥 구매량 변화율,-21.78970879550004,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 광주 김치찌개백반 가격 변화율,24.726134585289493,%,all_menu_changes,05_food_raw.csv
+2020→2026 광주 김치찌개백반 구매량 변화율,-3.6772062872558853,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 광주 자장면 가격 변화율,37.037037037037045,%,all_menu_changes,05_food_raw.csv
+2020→2026 광주 자장면 구매량 변화율,-12.330491143063904,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 광주 칼국수 가격 변화율,34.627831715210355,%,all_menu_changes,05_food_raw.csv
+2020→2026 광주 칼국수 구매량 변화율,-10.761619056147598,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대구 김밥 가격 변화율,46.84472112053819,%,all_menu_changes,05_food_raw.csv
+2020→2026 대구 김밥 구매량 변화율,-18.18589295841916,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대구 김치찌개백반 가격 변화율,35.52818569398391,%,all_menu_changes,05_food_raw.csv
+2020→2026 대구 김치찌개백반 구매량 변화율,-11.35445611753585,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대구 자장면 가격 변화율,40.629634623163,%,all_menu_changes,05_food_raw.csv
+2020→2026 대구 자장면 구매량 변화율,-14.570141887661647,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대구 칼국수 가격 변화율,31.44607604784597,%,all_menu_changes,05_food_raw.csv
+2020→2026 대구 칼국수 구매량 변화율,-8.601533849715304,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대전 김밥 가격 변화율,39.43661971830987,%,all_menu_changes,05_food_raw.csv
+2020→2026 대전 김밥 구매량 변화율,-13.83920697075528,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대전 김치찌개백반 가격 변화율,74.49908925318762,%,all_menu_changes,05_food_raw.csv
+2020→2026 대전 김치찌개백반 구매량 변화율,-31.151676586602385,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대전 자장면 가격 변화율,40.336134453781526,%,all_menu_changes,05_food_raw.csv
+2020→2026 대전 자장면 구매량 변화율,-14.391473165427016,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 대전 칼국수 가격 변화율,50.191570881226056,%,all_menu_changes,05_food_raw.csv
+2020→2026 대전 칼국수 구매량 변화율,-20.009028058254742,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 부산 김밥 가격 변화율,53.58705161854769,%,all_menu_changes,05_food_raw.csv
+2020→2026 부산 김밥 구매량 변화율,-21.77745711217266,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 부산 김치찌개백반 가격 변화율,30.861893157740106,%,all_menu_changes,05_food_raw.csv
+2020→2026 부산 김치찌개백반 구매량 변화율,-8.193520341592208,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 부산 자장면 가격 변화율,43.413234992829345,%,all_menu_changes,05_food_raw.csv
+2020→2026 부산 자장면 구매량 변화율,-16.2283053384334,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 부산 칼국수 가격 변화율,38.81015477973653,%,all_menu_changes,05_food_raw.csv
+2020→2026 부산 칼국수 구매량 변화율,-13.450354181143865,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 서울 김밥 가격 변화율,54.240692795286115,%,all_menu_changes,05_food_raw.csv
+2020→2026 서울 김밥 구매량 변화율,-22.108948588605102,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 서울 김치찌개백반 가격 변화율,32.53050847457628,%,all_menu_changes,05_food_raw.csv
+2020→2026 서울 김치찌개백반 구매량 변화율,-9.349402861821254,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 서울 자장면 가격 변화율,49.13974794614824,%,all_menu_changes,05_food_raw.csv
+2020→2026 서울 자장면 구매량 변화율,-19.444883757046206,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 서울 칼국수 가격 변화율,38.77924876847292,%,all_menu_changes,05_food_raw.csv
+2020→2026 서울 칼국수 구매량 변화율,-13.431079654496115,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 울산 김밥 가격 변화율,53.14009661835748,%,all_menu_changes,05_food_raw.csv
+2020→2026 울산 김밥 구매량 변화율,-21.54915663800986,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 울산 김치찌개백반 가격 변화율,36.068376068376075,%,all_menu_changes,05_food_raw.csv
+2020→2026 울산 김치찌개백반 구매량 변화율,-11.706378224065617,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 울산 자장면 가격 변화율,31.236897274633122,%,all_menu_changes,05_food_raw.csv
+2020→2026 울산 자장면 구매량 변화율,-8.455853637672151,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 울산 칼국수 가격 변화율,35.90982286634461,%,all_menu_changes,05_food_raw.csv
+2020→2026 울산 칼국수 구매량 변화율,-11.603374363444752,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 인천 김밥 가격 변화율,54.84364540499187,%,all_menu_changes,05_food_raw.csv
+2020→2026 인천 김밥 구매량 변화율,-22.412252044154656,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 인천 김치찌개백반 가격 변화율,28.95544143319604,%,all_menu_changes,05_food_raw.csv
+2020→2026 인천 김치찌개백반 구매량 변화율,-6.836271515766135,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 인천 자장면 가격 변화율,38.82791062328499,%,all_menu_changes,05_food_raw.csv
+2020→2026 인천 자장면 구매량 변화율,-13.461423727342703,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 인천 칼국수 가격 변화율,30.955238110893735,%,all_menu_changes,05_food_raw.csv
+2020→2026 인천 칼국수 구매량 변화율,-8.25896004195501,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전남 김밥 가격 변화율,35.68082530659509,%,all_menu_changes,05_food_raw.csv
+2020→2026 전남 김밥 구매량 변화율,-11.454181494702087,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전남 김치찌개백반 가격 변화율,28.364320688633704,%,all_menu_changes,05_food_raw.csv
+2020→2026 전남 김치찌개백반 구매량 변화율,-6.407250334082903,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전남 자장면 가격 변화율,34.3122940219432,%,all_menu_changes,05_food_raw.csv
+2020→2026 전남 자장면 구매량 변화율,-10.551972775596974,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전남 칼국수 가격 변화율,30.033281770027642,%,all_menu_changes,05_food_raw.csv
+2020→2026 전남 칼국수 구매량 변화율,-7.608501695017678,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전북 김밥 가격 변화율,49.28746928746928,%,all_menu_changes,05_food_raw.csv
+2020→2026 전북 김밥 구매량 변화율,-19.52459379485768,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전북 김치찌개백반 가격 변화율,37.942122186495176,%,all_menu_changes,05_food_raw.csv
+2020→2026 전북 김치찌개백반 구매량 변화율,-12.905720589073333,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전북 자장면 가격 변화율,39.04555314533622,%,all_menu_changes,05_food_raw.csv
+2020→2026 전북 자장면 구매량 변화율,-13.596879148739871,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 전북 칼국수 가격 변화율,33.49282296650718,%,all_menu_changes,05_food_raw.csv
+2020→2026 전북 칼국수 구매량 변화율,-10.002879066681691,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 제주 김밥 가격 변화율,52.63157894736843,%,all_menu_changes,05_food_raw.csv
+2020→2026 제주 김밥 구매량 변화율,-21.287784512865805,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 제주 김치찌개백반 가격 변화율,29.53271028037383,%,all_menu_changes,05_food_raw.csv
+2020→2026 제주 김치찌개백반 구매량 변화율,-7.251460220028328,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 제주 자장면 가격 변화율,32.6086956521739,%,all_menu_changes,05_food_raw.csv
+2020→2026 제주 자장면 구매량 변화율,-9.402851199450367,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 제주 칼국수 가격 변화율,36.065573770491795,%,all_menu_changes,05_food_raw.csv
+2020→2026 제주 칼국수 구매량 변화율,-11.704559799150038,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충남 김밥 가격 변화율,48.030303030303024,%,all_menu_changes,05_food_raw.csv
+2020→2026 충남 김밥 구매량 변화율,-18.841146128117835,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충남 김치찌개백반 가격 변화율,37.4795417348609,%,all_menu_changes,05_food_raw.csv
+2020→2026 충남 김치찌개백반 구매량 변화율,-12.612672542823889,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충남 자장면 가격 변화율,34.28874734607219,%,all_menu_changes,05_food_raw.csv
+2020→2026 충남 자장면 구매량 변화율,-10.536288634178003,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충남 칼국수 가격 변화율,35.489220563847425,%,all_menu_changes,05_food_raw.csv
+2020→2026 충남 칼국수 구매량 변화율,-11.328962686109922,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충북 김밥 가격 변화율,52.25514446608073,%,all_menu_changes,05_food_raw.csv
+2020→2026 충북 김밥 구매량 변화율,-21.093177019557064,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충북 김치찌개백반 가격 변화율,30.88804890568857,%,all_menu_changes,05_food_raw.csv
+2020→2026 충북 김치찌개백반 구매량 변화율,-8.211866303366854,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충북 자장면 가격 변화율,34.871562209691696,%,all_menu_changes,05_food_raw.csv
+2020→2026 충북 자장면 구매량 변화율,-10.922884443437619,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020→2026 충북 칼국수 가격 변화율,38.077010469648485,%,all_menu_changes,05_food_raw.csv
+2020→2026 충북 칼국수 구매량 변화율,-12.99080352780625,%,all_menu_changes,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 김치찌개백반 평균 가격,7100.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 광주 김치찌개백반 최저시급 구매량,1.2098591549295774,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 김치찌개백반 필요 노동시간,49.59254947613504,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 광주 김치찌개백반 평균 가격,7100.0,원/인분,all_menu_years,05_food_raw.csv
+2021년 광주 김치찌개백반 최저시급 구매량,1.228169014084507,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 광주 김치찌개백반 필요 노동시간,48.85321100917431,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 광주 김치찌개백반 평균 가격,7455.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2022년 광주 김치찌개백반 최저시급 구매량,1.2286140089418778,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 광주 김치찌개백반 필요 노동시간,48.83551673944687,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 광주 김치찌개백반 평균 가격,7933.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2023년 광주 김치찌개백반 최저시급 구매량,1.2126050420168069,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 광주 김치찌개백반 필요 노동시간,49.480249480249476,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 광주 김치찌개백반 평균 가격,8088.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2024년 광주 김치찌개백반 최저시급 구매량,1.218956043956044,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 광주 김치찌개백반 필요 노동시간,49.22244759972955,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 김치찌개백반 평균 가격,8355.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2025년 광주 김치찌개백반 최저시급 구매량,1.200398936170213,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 김치찌개백반 필요 노동시간,49.98338318378198,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 김치찌개백반 평균 가격,8855.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2026년 광주 김치찌개백반 최저시급 구매량,1.165370138017566,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 김치찌개백반 필요 노동시간,51.48578811369509,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 김치찌개백반 평균 가격,6100.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 대전 김치찌개백반 최저시급 구매량,1.4081967213114754,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 김치찌개백반 필요 노동시간,42.60768335273574,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 대전 김치찌개백반 평균 가격,6500.0,원/인분,all_menu_years,05_food_raw.csv
+2021년 대전 김치찌개백반 최저시급 구매량,1.3415384615384616,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 대전 김치찌개백반 필요 노동시간,44.72477064220184,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 대전 김치찌개백반 평균 가격,6944.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2022년 대전 김치찌개백반 최저시급 구매량,1.31904,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 대전 김치찌개백반 필요 노동시간,45.48762736535662,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 대전 김치찌개백반 평균 가격,8511.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2023년 대전 김치찌개백반 최저시급 구매량,1.1302872062663185,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 대전 김치찌개백반 필요 노동시간,53.083853083853086,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 대전 김치찌개백반 평균 가격,9477.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2024년 대전 김치찌개백반 최저시급 구매량,1.0403282532239155,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 대전 김치찌개백반 필요 노동시간,57.67410412440838,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 김치찌개백반 평균 가격,10166.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 대전 김치찌개백반 최저시급 구매량,0.9865573770491803,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 김치찌개백반 필요 노동시간,60.81754735792622,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 김치찌개백반 평균 가격,10644.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2026년 대전 김치찌개백반 최저시급 구매량,0.9695198329853861,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 김치찌개백반 필요 노동시간,61.88630490956073,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 칼국수 평균 가격,7625.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 제주 칼국수 최저시급 구매량,1.1265573770491804,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 칼국수 필요 노동시간,53.259604190919674,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 제주 칼국수 평균 가격,7791.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2021년 제주 칼국수 최저시급 구매량,1.119144385026738,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2021년 제주 칼국수 필요 노동시간,53.612385321100916,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 제주 칼국수 평균 가격,8555.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2022년 제주 칼국수 최저시급 구매량,1.0706493506493509,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2022년 제주 칼국수 필요 노동시간,56.04075691411935,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 제주 칼국수 평균 가격,9694.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2023년 제주 칼국수 최저시급 구매량,0.992320916905444,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2023년 제주 칼국수 필요 노동시간,60.46431046431047,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 제주 칼국수 평균 가격,9819.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2024년 제주 칼국수 최저시급 구매량,1.004130127298444,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2024년 제주 칼국수 필요 노동시간,59.75321162947938,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 칼국수 평균 가격,10041.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 제주 칼국수 최저시급 구매량,0.998838174273859,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 칼국수 필요 노동시간,60.069790628115655,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 칼국수 평균 가격,10375.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 제주 칼국수 최저시급 구매량,0.9946987951807229,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 칼국수 필요 노동시간,60.319767441860456,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020 대전과 광주 백반 가격 차이,-1000.0,원/인분,menus_numbers,05_food_raw.csv
+2026 대전과 광주 백반 가격 차이,1788.8888888888905,원/인분,menus_numbers,05_food_raw.csv
+대전 김치찌개백반 첫 시급 초과월,202412.0,연월,hour,01_minimum_raw.csv + 05_food_raw.csv
+대전 김치찌개백반 전체 81개월 중 시급 초과,21.0,개월,hour,01_minimum_raw.csv + 05_food_raw.csv
+대전 김치찌개백반 2026년 1~9월 시급 초과,9.0,개월,hour,01_minimum_raw.csv + 05_food_raw.csv
+대전 김치찌개백반 2020년 1~9월 평균,42.60768335273574,분,hour,01_minimum_raw.csv + 05_food_raw.csv
+대전 김치찌개백반 2026년 1~9월 평균,61.88630490956072,분,hour,01_minimum_raw.csv + 05_food_raw.csv
+대전 김치찌개백반 2026년 1~9월 평균 부족액,324.44444444444446,원,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 첫 시급 초과월,202210.0,연월,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 전체 81개월 중 시급 초과,39.0,개월,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 2026년 1~9월 시급 초과,9.0,개월,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 2020년 1~9월 평균,53.259604190919674,분,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 2026년 1~9월 평균,60.31976744186046,분,hour,01_minimum_raw.csv + 05_food_raw.csv
+제주 칼국수 2026년 1~9월 평균 부족액,55.0,원,hour,01_minimum_raw.csv + 05_food_raw.csv
+2020~2026년 경기 생활시급이 서울을 처음 웃돈 연도,2022.0,년,living_history,03_living_raw.csv
+2020년 서울 최저시급,8590.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 서울 생활시급,10523.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 서울 생활시급과 최저시급 차이,1933.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 서울 최저시급 대비 생활시급 초과율,22.50291036088475,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 서울 최저시급,8720.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 서울 생활시급,10702.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 서울 생활시급과 최저시급 차이,1982.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 서울 최저시급 대비 생활시급 초과율,22.729357798165136,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 서울 최저시급,9160.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 서울 생활시급,10766.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 서울 생활시급과 최저시급 차이,1606.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 서울 최저시급 대비 생활시급 초과율,17.532751091703055,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 서울 최저시급,9620.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 서울 생활시급,11157.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 서울 생활시급과 최저시급 차이,1537.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 서울 최저시급 대비 생활시급 초과율,15.977130977130978,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 서울 최저시급,9860.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 서울 생활시급,11436.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 서울 생활시급과 최저시급 차이,1576.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 서울 최저시급 대비 생활시급 초과율,15.983772819472616,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 서울 최저시급,10030.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 서울 생활시급,11779.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 서울 생활시급과 최저시급 차이,1749.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 서울 최저시급 대비 생활시급 초과율,17.437686939182452,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 서울 최저시급,10320.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 서울 생활시급과 최저시급 차이,1801.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 서울 최저시급 대비 생활시급 초과율,17.4515503875969,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 경기 최저시급,8590.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 경기 생활시급,10364.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 경기 생활시급과 최저시급 차이,1774.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 경기 최저시급 대비 생활시급 초과율,20.651920838183933,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 경기 최저시급,8720.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 경기 생활시급,10540.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 경기 생활시급과 최저시급 차이,1820.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 경기 최저시급 대비 생활시급 초과율,20.871559633027523,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 경기 최저시급,9160.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 경기 생활시급,11141.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 경기 생활시급과 최저시급 차이,1981.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 경기 최저시급 대비 생활시급 초과율,21.62663755458515,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 경기 최저시급,9620.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 경기 생활시급,11485.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 경기 생활시급과 최저시급 차이,1865.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 경기 최저시급 대비 생활시급 초과율,19.386694386694387,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 경기 최저시급,9860.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 경기 생활시급,11890.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 경기 생활시급과 최저시급 차이,2030.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 경기 최저시급 대비 생활시급 초과율,20.58823529411765,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 경기 최저시급,10030.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 경기 생활시급,12152.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 경기 생활시급과 최저시급 차이,2122.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 경기 최저시급 대비 생활시급 초과율,21.15653040877368,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 경기 최저시급,10320.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 경기 생활시급과 최저시급 차이,2232.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 경기 최저시급 대비 생활시급 초과율,21.627906976744185,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 인천 최저시급,8590.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 인천 생활시급,10000.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 인천 생활시급과 최저시급 차이,1410.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2020년 인천 최저시급 대비 생활시급 초과율,16.41443538998836,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 인천 최저시급,8720.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 인천 생활시급,10150.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 인천 생활시급과 최저시급 차이,1430.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2021년 인천 최저시급 대비 생활시급 초과율,16.39908256880734,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 인천 최저시급,9160.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 인천 생활시급,10670.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 인천 생활시급과 최저시급 차이,1510.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2022년 인천 최저시급 대비 생활시급 초과율,16.48471615720524,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 인천 최저시급,9620.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 인천 생활시급,11123.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 인천 생활시급과 최저시급 차이,1503.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 인천 최저시급 대비 생활시급 초과율,15.623700623700623,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 인천 최저시급,9860.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 인천 생활시급,11400.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 인천 생활시급과 최저시급 차이,1540.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2024년 인천 최저시급 대비 생활시급 초과율,15.61866125760649,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 인천 최저시급,10030.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 인천 생활시급,11630.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 인천 생활시급과 최저시급 차이,1600.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2025년 인천 최저시급 대비 생활시급 초과율,15.952143569292124,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 인천 최저시급,10320.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 인천 생활시급과 최저시급 차이,1690.0,원/시간,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2026년 인천 최저시급 대비 생활시급 초과율,16.375968992248062,%,living_history,01_minimum_raw.csv + 03_living_raw.csv
+2023년 4월 전국 환산시급,25786.82180036742,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전국 환산시급 대비 최저시급,37.30587691059676,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전국 특별급여 제외 환산시급 대비 최저시급,40.876084482920575,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전국 환산시급,25995.20402128918,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전국 환산시급 대비 최저시급,37.930073531736845,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전국 특별급여 제외 환산시급 대비 최저시급,41.800986982303115,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전국 환산시급,25756.99715099715,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전국 환산시급 대비 최저시급,38.9408747502684,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전국 특별급여 제외 환산시급 대비 최저시급,42.98975605765133,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 서울 환산시급,29809.669781931465,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 서울 환산시급 대비 최저시급,32.27140746735467,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 서울 특별급여 제외 환산시급 대비 최저시급,36.21738169729878,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 서울 환산시급,29678.68911605532,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 서울 환산시급 대비 최저시급,33.2224916048129,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 서울 특별급여 제외 환산시급 대비 최저시급,37.01363284016977,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 서울 환산시급,29685.300578034683,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 서울 환산시급 대비 최저시급,33.78776635134222,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 서울 특별급여 제외 환산시급 대비 최저시급,38.12103850989644,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 부산 환산시급,23546.810237203495,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 부산 환산시급 대비 최저시급,40.85479053464571,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 부산 특별급여 제외 환산시급 대비 최저시급,43.89972525711747,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 부산 환산시급,23374.95511669659,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 부산 환산시급 대비 최저시급,42.18189917702585,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 부산 특별급여 제외 환산시급 대비 최저시급,44.78144256819931,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 부산 환산시급,23379.238315060586,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 부산 환산시급 대비 최저시급,42.90131211648076,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 부산 특별급여 제외 환산시급 대비 최저시급,46.22606585689006,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대구 환산시급,21985.643382352944,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대구 환산시급 대비 최저시급,43.75582662148343,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대구 특별급여 제외 환산시급 대비 최저시급,47.07156419802279,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대구 환산시급,22120.443524541693,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대구 환산시급 대비 최저시급,44.57415145885637,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대구 특별급여 제외 환산시급 대비 최저시급,48.35750058876145,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대구 환산시급,22472.21453287197,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대구 환산시급 대비 최저시급,44.632895370984855,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대구 특별급여 제외 환산시급 대비 최저시급,48.931096475063235,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 인천 환산시급,23035.61552456034,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 인천 환산시급 대비 최저시급,41.76141935405743,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 인천 특별급여 제외 환산시급 대비 최저시급,44.73211146130327,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 인천 환산시급,23423.11176470588,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 인천 환산시급 대비 최저시급,42.09517547902035,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 인천 특별급여 제외 환산시급 대비 최저시급,44.97650150865278,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 인천 환산시급,24055.056882821387,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 인천 환산시급 대비 최저시급,41.69601447570385,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 인천 특별급여 제외 환산시급 대비 최저시급,45.30217740381527,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 광주 환산시급,23060.203955500616,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 광주 환산시급 대비 최저시급,41.716890356059984,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 광주 특별급여 제외 환산시급 대비 최저시급,46.14164643204086,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 광주 환산시급,22463.9486260454,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 광주 환산시급 대비 최저시급,43.89255052234232,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 광주 특별급여 제외 환산시급 대비 최저시급,47.04037592082133,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 광주 환산시급,21898.606793321822,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 광주 환산시급 대비 최저시급,45.802000532101154,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 광주 특별급여 제외 환산시급 대비 최저시급,49.365970620887495,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대전 환산시급,24492.394454946443,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대전 환산시급 대비 최저시급,39.27749905259737,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 대전 특별급여 제외 환산시급 대비 최저시급,41.84386724695214,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대전 환산시급,24028.40168878166,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대전 환산시급 대비 최저시급,41.034772631603786,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 대전 특별급여 제외 환산시급 대비 최저시급,43.49707560639062,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대전 환산시급,23982.543757292882,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대전 환산시급 대비 최저시급,41.82208568659429,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 대전 특별급여 제외 환산시급 대비 최저시급,44.383326672511664,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 울산 환산시급,28126.24925462135,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 울산 환산시급 대비 최저시급,34.20292522089259,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 울산 특별급여 제외 환산시급 대비 최저시급,41.40297604245022,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 울산 환산시급,27911.246393537218,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 울산 환산시급 대비 최저시급,35.32626189808227,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 울산 특별급여 제외 환산시급 대비 최저시급,41.95065855938156,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 울산 환산시급,28229.776161163965,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 울산 환산시급 대비 최저시급,35.52986018287452,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 울산 특별급여 제외 환산시급 대비 최저시급,42.88564663410694,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 세종 환산시급,24619.02644230769,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 세종 환산시급 대비 최저시급,39.07546881491655,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 세종 특별급여 제외 환산시급 대비 최저시급,43.882325689135975,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 세종 환산시급,25185.662790697676,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 세종 환산시급 대비 최저시급,39.149257583333444,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 세종 특별급여 제외 환산시급 대비 최저시급,44.24184526415141,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 세종 환산시급,25102.662116040952,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 세종 환산시급 대비 최저시급,39.95592162151874,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 세종 특별급여 제외 환산시급 대비 최저시급,45.24471844222239,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경기 환산시급,25419.022004889976,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경기 환산시급 대비 최저시급,37.84567320548114,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경기 특별급여 제외 환산시급 대비 최저시급,40.55273036100421,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경기 환산시급,26090.85358624778,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경기 환산시급 대비 최저시급,37.79102116151962,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경기 특별급여 제외 환산시급 대비 최저시급,41.12678828301589,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경기 환산시급,26024.51851851852,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경기 환산시급 대비 최저시급,38.54057854274175,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경기 특별급여 제외 환산시급 대비 최저시급,41.913286845161814,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 강원 환산시급,22094.96581727781,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 강원 환산시급 대비 최저시급,43.53932963533873,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 강원 특별급여 제외 환산시급 대비 최저시급,45.87677281237672,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 강원 환산시급,22259.8600973236,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 강원 환산시급 대비 최저시급,44.29497740278031,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 강원 특별급여 제외 환산시급 대비 최저시급,47.21218196995284,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 강원 환산시급,21838.323732718894,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 강원 환산시급 대비 최저시급,45.92843353161179,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 강원 특별급여 제외 환산시급 대비 최저시급,48.93022529101014,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충북 환산시급,23067.0174383644,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충북 환산시급 대비 최저시급,41.70456811638029,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충북 특별급여 제외 환산시급 대비 최저시급,44.914134816577906,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충북 환산시급,22973.408826945415,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충북 환산시급 대비 최저시급,42.919185717163785,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충북 특별급여 제외 환산시급 대비 최저시급,46.264452770880204,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충북 환산시급,22714.584031267448,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충북 환산시급 대비 최저시급,44.156652775121664,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충북 특별급여 제외 환산시급 대비 최저시급,47.81263998462648,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충남 환산시급,24064.16367980884,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충남 환산시급 대비 최저시급,39.97645680939126,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 충남 특별급여 제외 환산시급 대비 최저시급,42.24149124277314,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충남 환산시급,26897.454022988506,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충남 환산시급 대비 최저시급,36.6577446013029,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 충남 특별급여 제외 환산시급 대비 최저시급,43.24384817921833,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충남 환산시급,26616.316371681416,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충남 환산시급 대비 최저시급,37.683651862026544,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 충남 특별급여 제외 환산시급 대비 최저시급,44.13018402340081,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전북 환산시급,22168.082614056722,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전북 환산시급 대비 최저시급,43.39572423778313,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전북 특별급여 제외 환산시급 대비 최저시급,47.70220711868842,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전북 환산시급,22308.02985074627,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전북 환산시급 대비 최저시급,44.19933120929616,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전북 특별급여 제외 환산시급 대비 최저시급,48.763514008271976,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전북 환산시급,21888.410786001146,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전북 환산시급 대비 최저시급,45.82333591077678,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전북 특별급여 제외 환산시급 대비 최저시급,50.29732817498415,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전남 환산시급,24216.10771113831,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전남 환산시급 대비 최저시급,39.72562442632032,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 전남 특별급여 제외 환산시급 대비 최저시급,44.07242993209028,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전남 환산시급,24233.453453453454,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전남 환산시급 대비 최저시급,40.68755622857738,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 전남 특별급여 제외 환산시급 대비 최저시급,44.874841972187106,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전남 환산시급,24697.826844857642,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전남 환산시급 대비 최저시급,40.610860473695304,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 전남 특별급여 제외 환산시급 대비 최저시급,45.5321509456657,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경북 환산시급,23852.5843373494,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경북 환산시급 대비 최저시급,40.33105957804577,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경북 특별급여 제외 환산시급 대비 최저시급,43.734182536507,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경북 환산시급,24520.029359953023,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경북 환산시급 대비 최저시급,40.212023628746955,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경북 특별급여 제외 환산시급 대비 최저시급,44.26108472419293,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경북 환산시급,24616.651583710405,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경북 환산시급 대비 최저시급,40.74477784231694,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경북 특별급여 제외 환산시급 대비 최저시급,45.22978941018784,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경남 환산시급,23275.918487891315,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경남 환산시급 대비 최저시급,41.330270188927464,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 경남 특별급여 제외 환산시급 대비 최저시급,44.7169746565573,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경남 환산시급,23396.274175199087,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경남 환산시급 대비 최저시급,42.14346235714729,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 경남 특별급여 제외 환산시급 대비 최저시급,45.796550835870775,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경남 환산시급,23385.845225027442,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경남 환산시급 대비 최저시급,42.889191746064974,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 경남 특별급여 제외 환산시급 대비 최저시급,46.78411169207264,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 제주 환산시급,20973.824079850277,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 제주 환산시급 대비 최저시급,45.86669537884611,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2023년 4월 제주 특별급여 제외 환산시급 대비 최저시급,48.90528981745263,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 제주 환산시급,21103.881856540083,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 제주 환산시급 대비 최저시급,46.72126231101124,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2024년 4월 제주 특별급여 제외 환산시급 대비 최저시급,50.050056971932605,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 제주 환산시급,20984.102112676057,원/시간,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 제주 환산시급 대비 최저시급,47.79808993562363,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2025년 4월 제주 특별급여 제외 환산시급 대비 최저시급,51.95603633948263,%,all_wages,01_minimum_raw.csv + 04_regional_wage_raw.csv
+2026년 1~9월 경기 김밥 평균가격,3698.8888888888887,원/줄,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김밥 최저시급 기준 필요 노동시간,21.50516795865633,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김밥 생활시급 기준 필요 노동시간,17.681113235606542,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김밥 두 시급 간 필요 노동시간 차이,3.8240547230497874,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김밥 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김밥 생활시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 평균가격,3839.222222222222,원/줄,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 최저시급 기준 필요 노동시간,22.321059431524546,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 생활시급 기준 필요 노동시간,19.00448257844512,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 두 시급 간 필요 노동시간 차이,3.3165768530794253,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김밥 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 평균가격,3598.222222222222,원/줄,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 최저시급 기준 필요 노동시간,20.919896640826874,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 생활시급 기준 필요 노동시간,17.976131001942825,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 두 시급 간 필요 노동시간 차이,2.9437656388840487,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 최저시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김밥 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 평균가격,8785.333333333334,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 최저시급 기준 필요 노동시간,51.077519379844965,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 생활시급 기준 필요 노동시간,41.9949012109624,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 두 시급 간 필요 노동시간 차이,9.082618168882568,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 김치찌개백반 생활시급 기준 최단 개월 수,5.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 평균가격,8688.111111111111,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 최저시급 기준 필요 노동시간,50.51227390180878,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 생활시급 기준 필요 노동시간,43.00690262079586,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 두 시급 간 필요 노동시간 차이,7.50537128101292,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 최저시급 기준 최단 개월 수,1.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 김치찌개백반 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 평균가격,8453.888888888889,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 최저시급 기준 필요 노동시간,49.15051679586563,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 생활시급 기준 필요 노동시간,42.23424923674716,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 두 시급 간 필요 노동시간 차이,6.916267559118467,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 최저시급 기준 최단 개월 수,8.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 김치찌개백반 생활시급 기준 최단 개월 수,4.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 평균가격,7578.444444444444,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 최저시급 기준 필요 노동시간,44.06072351421189,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 생활시급 기준 필요 노동시간,36.225833864457194,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 두 시급 간 필요 노동시간 차이,7.834889649754693,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 자장면 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 평균가격,7705.222222222223,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 최저시급 기준 필요 노동시간,44.79780361757106,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 생활시급 기준 필요 노동시간,38.14151747655584,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 두 시급 간 필요 노동시간 차이,6.656286141015222,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 자장면 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 평균가격,7083.0,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 최저시급 기준 필요 노동시간,41.18023255813954,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 생활시급 기준 필요 노동시간,35.385512073272274,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 두 시급 간 필요 노동시간 차이,5.794720484867263,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 최저시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 자장면 생활시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 평균가격,9787.111111111111,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 최저시급 기준 필요 노동시간,56.90180878552971,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 생활시급 기준 필요 노동시간,46.78351391544508,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 두 시급 간 필요 노동시간 차이,10.118294870084632,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 경기 칼국수 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 평균가격,10016.777777777777,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 최저시급 기준 필요 노동시간,58.237080103359176,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 생활시급 기준 필요 노동시간,49.58391771856007,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 두 시급 간 필요 노동시간 차이,8.653162384799103,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 최저시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 서울 칼국수 생활시급 기준 최단 개월 수,0.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 평균가격,8851.555555555555,원/인분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 최저시급 기준 필요 노동시간,51.462532299741596,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 생활시급 기준 필요 노동시간,44.22092700527338,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 두 시급 간 필요 노동시간 차이,7.241605294468215,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 최저시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 칼국수 생활시급 기준 최단 개월 수,9.0,개월,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김밥 가격 차이,2.7976778656126466,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김밥 생활시급 차이,4.512905911740206,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김밥 생활시급 노동시간 차이,-0.29501776633628296,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김치찌개백반 가격 차이,3.9206151015311885,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김치찌개백반 생활시급 차이,4.512905911740206,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 김치찌개백반 생활시급 노동시간 차이,-0.23934802578476422,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 자장면 가격 차이,6.99483897281441,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 자장면 생활시급 차이,4.512905911740206,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 자장면 생활시급 노동시간 차이,0.8403217911849197,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 칼국수 가격 차이,10.56939144406508,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 칼국수 생활시급 차이,4.512905911740206,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2026년 1~9월 인천 대비 경기 칼국수 생활시급 노동시간 차이,2.562586910171696,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
