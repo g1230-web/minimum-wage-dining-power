@@ -2105,3 +2105,281 @@
 "2026년 인천 생활시급 적용, 서울에서 김치찌개백반 구입",43.404385234526785,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
 "2026년 인천 생활시급 적용, 경기에서 김치찌개백반 구입",43.890091590341385,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
 "2026년 인천 생활시급 적용, 인천에서 김치찌개백반 구입",42.234249236747154,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+2026년 4월 전남 자장면 가격,7278.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전남 자장면 최저시급,42.31395348837209,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전남 자장면 중위시급,27.10683673469388,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 자장면 주 35시간 이상,25.299714285714288,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 김밥 가격,2889.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전남 김밥 최저시급,16.796511627906977,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전남 김밥 중위시급,10.760051020408165,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 김밥 주 35시간 이상,10.042714285714286,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 칼국수 가격,9333.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전남 칼국수 최저시급,54.26162790697674,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전남 칼국수 중위시급,34.76066326530613,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 칼국수 주 35시간 이상,32.443285714285715,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 김치찌개백반 가격,8800.0,원,workplace-median,05_food_raw.csv
+2026년 4월 광주 김치찌개백반 최저시급,51.16279069767442,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 광주 김치찌개백반 중위시급,32.98972922502334,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 김치찌개백반 주 35시간 이상,30.590476190476192,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 자장면 가격,7400.0,원,workplace-median,05_food_raw.csv
+2026년 4월 광주 자장면 최저시급,43.02325581395349,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 광주 자장면 중위시급,27.741363211951445,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 자장면 주 35시간 이상,25.723809523809525,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 김밥 가격,3720.0,원,workplace-median,05_food_raw.csv
+2026년 4월 광주 김밥 최저시급,21.627906976744185,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 광주 김밥 중위시급,13.945658263305322,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 김밥 주 35시간 이상,12.931428571428572,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 김밥 가격,3550.0,원,workplace-median,05_food_raw.csv
+2026년 4월 인천 김밥 최저시급,20.63953488372093,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 인천 김밥 중위시급,12.81510989010989,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 김밥 주 35시간 이상,12.34047619047619,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 김치찌개백반 가격,8417.0,원,workplace-median,05_food_raw.csv
+2026년 4월 인천 김치찌개백반 최저시급,48.93604651162791,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 인천 김치찌개백반 중위시급,30.384445054945054,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 김치찌개백반 주 35시간 이상,29.259095238095238,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 자장면 가격,7083.0,원,workplace-median,05_food_raw.csv
+2026년 4월 인천 자장면 최저시급,41.18023255813954,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 인천 자장면 중위시급,25.56885164835165,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 자장면 주 35시간 이상,24.621857142857145,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 칼국수 가격,8833.0,원,workplace-median,05_food_raw.csv
+2026년 4월 인천 칼국수 최저시급,51.354651162790695,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 인천 칼국수 중위시급,31.88615934065934,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 인천 칼국수 주 35시간 이상,30.705190476190477,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 김치찌개백반 가격,8800.0,원,workplace-median,05_food_raw.csv
+2026년 4월 울산 김치찌개백반 최저시급,51.16279069767442,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 울산 김치찌개백반 중위시급,29.366857142857146,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 김치찌개백반 주 35시간 이상,26.766666666666662,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 자장면 가격,7000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 울산 자장면 최저시급,40.69767441860465,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 울산 자장면 중위시급,23.360000000000003,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 자장면 주 35시간 이상,21.291666666666664,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 칼국수 가격,9200.0,원,workplace-median,05_food_raw.csv
+2026년 4월 광주 칼국수 최저시급,53.48837209302326,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 광주 칼국수 중위시급,34.48926237161531,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 광주 칼국수 주 35시간 이상,31.98095238095238,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 김치찌개백반 가격,9286.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충북 김치찌개백반 최저시급,53.98837209302326,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충북 김치찌개백반 중위시급,33.39300492610838,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 김치찌개백반 주 35시간 이상,32.27990476190476,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 김밥 가격,3500.0,원,workplace-median,05_food_raw.csv
+2026년 4월 울산 김밥 최저시급,20.348837209302324,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 울산 김밥 중위시급,11.680000000000001,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 김밥 주 35시간 이상,10.645833333333332,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 김밥 가격,3380.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전북 김밥 최저시급,19.651162790697676,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전북 김밥 중위시급,13.218214285714287,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 김밥 주 35시간 이상,11.74952380952381,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 자장면 가격,7100.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전북 자장면 최저시급,41.27906976744186,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전북 자장면 중위시급,27.766071428571433,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 자장면 주 35시간 이상,24.68095238095238,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 김치찌개백반 가격,9550.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전북 김치찌개백반 최저시급,55.52325581395349,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전북 김치찌개백반 중위시급,37.34732142857143,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 김치찌개백반 주 35시간 이상,33.19761904761905,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 칼국수 가격,10375.0,원,workplace-median,05_food_raw.csv
+2026년 4월 제주 칼국수 최저시급,60.31976744186046,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 제주 칼국수 중위시급,41.61401098901099,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 칼국수 주 35시간 이상,38.641581632653065,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 김밥 가격,3625.0,원,workplace-median,05_food_raw.csv
+2026년 4월 제주 김밥 최저시급,21.075581395348838,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 제주 김밥 중위시급,14.539835164835166,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 김밥 주 35시간 이상,13.501275510204083,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 자장면 가격,7750.0,원,workplace-median,05_food_raw.csv
+2026년 4월 제주 자장면 최저시급,45.05813953488372,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 제주 자장면 중위시급,31.085164835164836,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 자장면 주 35시간 이상,28.86479591836735,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 김치찌개백반 가격,9625.0,원,workplace-median,05_food_raw.csv
+2026년 4월 제주 김치찌개백반 최저시급,55.9593023255814,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 제주 김치찌개백반 중위시급,38.60576923076923,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 제주 김치찌개백반 주 35시간 이상,35.84821428571429,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 칼국수 가격,9000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충남 칼국수 최저시급,52.325581395348834,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충남 칼국수 중위시급,31.285714285714285,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 칼국수 주 35시간 이상,31.285714285714285,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 김밥 가격,3250.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충남 김밥 최저시급,18.8953488372093,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충남 김밥 중위시급,11.297619047619047,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 김밥 주 35시간 이상,11.297619047619047,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 자장면 가격,7050.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충남 자장면 최저시급,40.98837209302326,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충남 자장면 중위시급,24.507142857142856,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 자장면 주 35시간 이상,24.507142857142856,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 김치찌개백반 가격,9400.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충남 김치찌개백반 최저시급,54.651162790697676,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충남 김치찌개백반 중위시급,32.67619047619048,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충남 김치찌개백반 주 35시간 이상,32.67619047619048,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 칼국수 가격,8714.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충북 칼국수 최저시급,50.66279069767442,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충북 칼국수 중위시급,31.336059113300497,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 칼국수 주 35시간 이상,30.29152380952381,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 김밥 가격,3143.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충북 김밥 최저시급,18.273255813953487,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충북 김밥 중위시급,11.30241379310345,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 김밥 주 35시간 이상,10.925666666666666,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 자장면 가격,7000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 충북 자장면 최저시급,40.69767441860465,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 충북 자장면 중위시급,25.172413793103452,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 충북 자장면 주 35시간 이상,24.333333333333332,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 칼국수 가격,9300.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전북 칼국수 최저시급,54.06976744186046,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전북 칼국수 중위시급,36.36964285714286,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전북 칼국수 주 35시간 이상,32.32857142857143,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 칼국수 가격,9300.0,원,workplace-median,05_food_raw.csv
+2026년 4월 울산 칼국수 최저시급,54.06976744186046,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 울산 칼국수 중위시급,31.035428571428575,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 울산 칼국수 주 35시간 이상,28.287499999999994,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 김치찌개백반 가격,8222.0,원,workplace-median,05_food_raw.csv
+2026년 4월 전남 김치찌개백반 최저시급,47.80232558139535,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 전남 김치찌개백반 중위시급,30.62275510204082,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 전남 김치찌개백반 주 35시간 이상,28.581238095238096,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 자장면 가격,7731.0,원,workplace-median,05_food_raw.csv
+2026년 4월 서울 자장면 최저시급,44.94767441860465,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 서울 자장면 중위시급,25.67620564149227,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 자장면 주 35시간 이상,23.969084942084937,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 칼국수 가격,9278.0,원,workplace-median,05_food_raw.csv
+2026년 4월 강원 칼국수 최저시급,53.94186046511628,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 강원 칼국수 중위시급,37.62744444444445,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 칼국수 주 35시간 이상,33.364236453201976,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 김밥 가격,3389.0,원,workplace-median,05_food_raw.csv
+2026년 4월 강원 김밥 최저시급,19.703488372093023,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 강원 김밥 중위시급,13.74427777777778,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 김밥 주 35시간 이상,12.187044334975372,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 자장면 가격,7056.0,원,workplace-median,05_food_raw.csv
+2026년 4월 강원 자장면 최저시급,41.02325581395349,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 강원 자장면 중위시급,28.616000000000003,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 자장면 주 35시간 이상,25.37379310344828,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 김치찌개백반 가격,9000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 강원 김치찌개백반 최저시급,52.325581395348834,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 강원 김치찌개백반 중위시급,36.50000000000001,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 강원 김치찌개백반 주 35시간 이상,32.36453201970444,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 칼국수 가격,9810.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경기 칼국수 최저시급,57.03488372093023,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경기 칼국수 중위시급,34.10142857142857,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 칼국수 주 35시간 이상,34.10142857142857,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 김밥 가격,3672.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경기 김밥 최저시급,21.348837209302324,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경기 김밥 중위시급,12.76457142857143,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 김밥 주 35시간 이상,12.76457142857143,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 자장면 가격,7603.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경기 자장면 최저시급,44.20348837209303,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경기 자장면 중위시급,26.42947619047619,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 자장면 주 35시간 이상,26.42947619047619,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 김치찌개백반 가격,8776.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경기 김치찌개백반 최저시급,51.02325581395349,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경기 김치찌개백반 중위시급,30.50704761904762,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경기 김치찌개백반 주 35시간 이상,30.50704761904762,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 칼국수 가격,8077.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경남 칼국수 최저시급,46.9593023255814,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경남 칼국수 중위시급,29.045369458128082,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 칼국수 주 35시간 이상,28.077190476190477,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 김밥 가격,3669.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경남 김밥 최저시급,21.33139534883721,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경남 김밥 중위시급,13.19394088669951,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 김밥 주 35시간 이상,12.754142857142858,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 자장면 가격,6962.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경남 자장면 최저시급,40.47674418604651,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경남 자장면 중위시급,25.035763546798034,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 자장면 주 35시간 이상,24.201238095238097,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 김치찌개백반 가격,8808.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경남 김치찌개백반 최저시급,51.2093023255814,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경남 김치찌개백반 중위시급,31.674088669950745,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경남 김치찌개백반 주 35시간 이상,30.618285714285715,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 칼국수 가격,8385.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경북 칼국수 최저시급,48.75,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경북 칼국수 중위시급,31.229846938775513,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 칼국수 주 35시간 이상,29.147857142857145,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 김밥 가격,3462.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경북 김밥 최저시급,20.127906976744185,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경북 김밥 중위시급,12.894183673469389,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 김밥 주 35시간 이상,12.034571428571429,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 자장면 가격,6769.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경북 자장면 최저시급,39.354651162790695,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경북 자장면 중위시급,25.21107142857143,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 자장면 주 35시간 이상,23.530333333333335,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 김치찌개백반 가격,8654.0,원,workplace-median,05_food_raw.csv
+2026년 4월 서울 김치찌개백반 최저시급,50.31395348837209,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 서울 김치찌개백반 중위시급,28.74167424931757,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 김치찌개백반 주 35시간 이상,26.830741312741306,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 칼국수 가격,7417.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대구 칼국수 최저시급,43.122093023255815,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대구 칼국수 중위시급,29.749505494505495,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 칼국수 주 35시간 이상,27.624540816326533,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 김밥 가격,3800.0,원,workplace-median,05_food_raw.csv
+2026년 4월 서울 김밥 최저시급,22.093023255813954,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 서울 김밥 중위시급,12.620564149226572,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 김밥 주 35시간 이상,11.781467181467178,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 칼국수 가격,10038.0,원,workplace-median,05_food_raw.csv
+2026년 4월 서울 칼국수 최저시급,58.36046511627907,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 서울 칼국수 중위시급,33.33821656050956,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 서울 칼국수 주 35시간 이상,31.121675675675668,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 김치찌개백반 가격,8429.0,원,workplace-median,05_food_raw.csv
+2026년 4월 부산 김치찌개백반 최저시급,49.00581395348837,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 부산 김치찌개백반 중위시급,32.230890476190474,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 김치찌개백반 주 35시간 이상,29.300809523809523,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 자장면 가격,7000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 부산 자장면 최저시급,40.69767441860465,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 부산 자장면 중위시급,26.766666666666666,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 자장면 주 35시간 이상,24.333333333333332,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 김치찌개백반 가격,8923.0,원,workplace-median,05_food_raw.csv
+2026년 4월 경북 김치찌개백반 최저시급,51.877906976744185,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 경북 김치찌개백반 중위시급,33.233622448979595,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 경북 김치찌개백반 주 35시간 이상,31.01804761904762,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 칼국수 가격,8000.0,원,workplace-median,05_food_raw.csv
+2026년 4월 부산 칼국수 최저시급,46.51162790697674,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 부산 칼국수 중위시급,30.59047619047619,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 칼국수 주 35시간 이상,27.80952380952381,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 김밥 가격,3543.0,원,workplace-median,05_food_raw.csv
+2026년 4월 부산 김밥 최저시급,20.598837209302324,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 부산 김밥 중위시급,13.547757142857142,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 부산 김밥 주 35시간 이상,12.316142857142857,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 자장면 가격,7400.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대전 자장면 최저시급,43.02325581395349,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대전 자장면 중위시급,25.723809523809525,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 자장면 주 35시간 이상,25.723809523809525,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 김밥 가격,3300.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대전 김밥 최저시급,19.186046511627907,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대전 김밥 중위시급,11.471428571428572,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 김밥 주 35시간 이상,11.471428571428572,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 칼국수 가격,8600.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대전 칼국수 최저시급,50.0,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대전 칼국수 중위시급,29.895238095238096,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 칼국수 주 35시간 이상,29.895238095238096,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 김치찌개백반 가격,8583.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대구 김치찌개백반 최저시급,49.901162790697676,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대구 김치찌개백반 중위시급,34.42631868131868,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 김치찌개백반 주 35시간 이상,31.96729591836735,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 자장면 가격,6750.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대구 자장면 최저시급,39.24418604651163,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대구 자장면 중위시급,27.074175824175825,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 자장면 주 35시간 이상,25.140306122448983,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 김밥 가격,3250.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대구 김밥 최저시급,18.8953488372093,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대구 김밥 중위시급,13.035714285714286,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대구 김밥 주 35시간 이상,12.104591836734695,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 김치찌개백반 가격,10800.0,원,workplace-median,05_food_raw.csv
+2026년 4월 대전 김치찌개백반 최저시급,62.7906976744186,분,workplace-median,05_food_raw.csv + 01_minimum_raw.csv
+2026년 4월 대전 김치찌개백반 중위시급,37.542857142857144,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+2026년 4월 대전 김치찌개백반 주 35시간 이상,37.542857142857144,분,workplace-median,05_food_raw.csv + workplace_pay.csv
+강원 2026년 4월 중위시급 추정치,14794.520547945203,원/시간,workplace-median,workplace_pay.csv
+경기 2026년 4월 중위시급 추정치,17260.27397260274,원/시간,workplace-median,workplace_pay.csv
+경남 2026년 4월 중위시급 추정치,16684.931506849312,원/시간,workplace-median,workplace_pay.csv
+경북 2026년 4월 중위시급 추정치,16109.58904109589,원/시간,workplace-median,workplace_pay.csv
+광주 2026년 4월 중위시급 추정치,16004.981320049814,원/시간,workplace-median,workplace_pay.csv
+대구 2026년 4월 중위시급 추정치,14958.90410958904,원/시간,workplace-median,workplace_pay.csv
+대전 2026년 4월 중위시급 추정치,17260.27397260274,원/시간,workplace-median,workplace_pay.csv
+부산 2026년 4월 중위시급 추정치,15691.158156911582,원/시간,workplace-median,workplace_pay.csv
+서울 2026년 4월 중위시급 추정치,18065.75342465753,원/시간,workplace-median,workplace_pay.csv
+세종 2026년 4월 중위시급 추정치,17979.452054794518,원/시간,workplace-median,workplace_pay.csv
+울산 2026년 4월 중위시급 추정치,17979.452054794518,원/시간,workplace-median,workplace_pay.csv
+인천 2026년 4월 중위시급 추정치,16621.004566210046,원/시간,workplace-median,workplace_pay.csv
+전남 2026년 4월 중위시급 추정치,16109.58904109589,원/시간,workplace-median,workplace_pay.csv
+전북 2026년 4월 중위시급 추정치,15342.465753424656,원/시간,workplace-median,workplace_pay.csv
+제주 2026년 4월 중위시급 추정치,14958.90410958904,원/시간,workplace-median,workplace_pay.csv
+충남 2026년 4월 중위시급 추정치,17260.27397260274,원/시간,workplace-median,workplace_pay.csv
+충북 2026년 4월 중위시급 추정치,16684.931506849312,원/시간,workplace-median,workplace_pay.csv
+2022년 4월 16개 시도 표본 수,157115.0,명,median-numbers,sample_size.csv
+2023년 4월 16개 시도 표본 수,161621.0,명,median-numbers,sample_size.csv
+2024년 4월 16개 시도 표본 수,161045.0,명,median-numbers,sample_size.csv
+2025년 4월 16개 시도 표본 수,160377.0,명,median-numbers,sample_size.csv
+2026년 4월 16개 시도 표본 수,159545.0,명,median-numbers,sample_size.csv
