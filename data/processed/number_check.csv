@@ -702,3 +702,1370 @@
 2026년 1~9월 인천 대비 경기 칼국수 가격 차이,10.56939144406508,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
 2026년 1~9월 인천 대비 경기 칼국수 생활시급 차이,4.512905911740206,%,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
 2026년 1~9월 인천 대비 경기 칼국수 생활시급 노동시간 차이,2.562586910171696,분,menu_ranks,01_minimum_raw.csv + 03_living_raw.csv + 05_food_raw.csv
+2020년 강원 김밥 평균 가격,2333.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 강원 김밥 최저시급 구매량,3.6819545649378482,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 김밥 필요 노동시간,16.295692665890574,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 김밥 평균 가격,3342.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2025년 강원 김밥 최저시급 구매량,3.000997340425532,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 김밥 필요 노동시간,19.993353273512795,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 김밥 평균 가격,3386.5555555555557,원/줄,all_menu_years,05_food_raw.csv
+2026년 강원 김밥 최저시급 구매량,3.047344072968273,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 김밥 필요 노동시간,19.689276485788113,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 김치찌개백반 평균 가격,7043.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2020년 강원 김치찌개백반 최저시급 구매량,1.2195545179202423,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 김치찌개백반 필요 노동시간,49.19829258828095,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 김치찌개백반 평균 가격,8592.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2025년 강원 김치찌개백반 최저시급 구매량,1.1672442329574844,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 김치찌개백반 필요 노동시간,51.40312396144898,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 김치찌개백반 평균 가격,9000.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 강원 김치찌개백반 최저시급 구매량,1.1466666666666667,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 김치찌개백반 필요 노동시간,52.325581395348834,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 자장면 평균 가격,5000.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 강원 자장면 최저시급 구매량,1.718,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 자장면 필요 노동시간,34.924330616996514,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 자장면 평균 가격,6808.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2025년 강원 자장면 최저시급 구매량,1.4731946144430845,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 자장면 필요 노동시간,40.727816550348955,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 자장면 평균 가격,7080.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2026년 강원 자장면 최저시급 구매량,1.4575584953627418,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 자장면 필요 노동시간,41.16472868217054,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 칼국수 평균 가격,7179.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2020년 강원 칼국수 최저시급 구매량,1.1964899247841025,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 강원 칼국수 필요 노동시간,50.146682188591384,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 칼국수 평균 가격,9135.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 강원 칼국수 최저시급 구매량,1.0978946984347064,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 강원 칼국수 필요 노동시간,54.65004985044865,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 칼국수 평균 가격,9327.333333333334,원/인분,all_menu_years,05_food_raw.csv
+2026년 강원 칼국수 최저시급 구매량,1.1064255592881138,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 강원 칼국수 필요 노동시간,54.22868217054264,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 김밥 평균 가격,2392.3333333333335,원/줄,all_menu_years,05_food_raw.csv
+2020년 경기 김밥 최저시급 구매량,3.5906367563048627,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 김밥 필요 노동시간,16.71012805587893,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 김밥 평균 가격,3534.4444444444443,원/줄,all_menu_years,05_food_raw.csv
+2025년 경기 김밥 최저시급 구매량,2.8377868594781517,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 김밥 필요 노동시간,21.143236955799267,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김밥 최저시급 구매량,2.7900270351456897,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김밥 필요 노동시간,21.50516795865633,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 김치찌개백반 평균 가격,6395.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2020년 경기 김치찌개백반 최저시급 구매량,1.3431202223766505,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 김치찌개백반 필요 노동시간,44.6720993403182,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 김치찌개백반 평균 가격,8534.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 경기 김치찌개백반 최저시급 구매량,1.1752069989064209,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 김치찌개백반 필요 노동시간,51.054835493519434,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김치찌개백반 최저시급 구매량,1.1746850811959326,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 김치찌개백반 필요 노동시간,51.077519379844965,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 자장면 평균 가격,5405.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2020년 경기 자장면 최저시급 구매량,1.5890078720736647,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 자장면 필요 노동시간,37.75941016686069,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 자장면 평균 가격,7383.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2025년 경기 자장면 최저시급 구매량,1.3584650112866818,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 자장면 필요 노동시간,44.16749750747756,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 자장면 최저시급 구매량,1.3617570301732986,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 자장면 필요 노동시간,44.06072351421189,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 칼국수 평균 가격,7081.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2020년 경기 칼국수 최저시급 구매량,1.2130674240165695,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경기 칼국수 필요 노동시간,49.46138921226232,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 칼국수 평균 가격,9452.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 경기 칼국수 최저시급 구매량,1.0611510791366907,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경기 칼국수 필요 노동시간,56.54237288135593,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 칼국수 최저시급 구매량,1.0544480268834295,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경기 칼국수 필요 노동시간,56.90180878552972,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 김밥 평균 가격,2610.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 경남 김밥 최저시급 구매량,3.2911877394636013,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 김밥 필요 노동시간,18.230500582072178,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 김밥 평균 가격,3548.0,원/줄,all_menu_years,05_food_raw.csv
+2025년 경남 김밥 최저시급 구매량,2.826944757609921,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 김밥 필요 노동시간,21.22432701894317,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 김밥 평균 가격,3676.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2026년 경남 김밥 최저시급 구매량,2.807314492972646,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 김밥 필요 노동시간,21.372739018087856,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 김치찌개백반 평균 가격,6900.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 경남 김치찌개백반 최저시급 구매량,1.2449275362318841,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 김치찌개백반 필요 노동시간,48.19557625145518,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 김치찌개백반 평균 가격,8427.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2025년 경남 김치찌개백반 최저시급 구매량,1.1901591361556818,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 김치찌개백반 필요 노동시간,50.41342638750416,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 김치찌개백반 평균 가격,8773.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2026년 경남 김치찌개백반 최저시급 구매량,1.1762322070817082,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 김치찌개백반 필요 노동시간,51.01033591731266,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 자장면 평균 가격,4900.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 경남 자장면 최저시급 구매량,1.7530612244897958,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 자장면 필요 노동시간,34.22584400465658,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 자장면 평균 가격,6646.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2025년 경남 자장면 최저시급 구매량,1.5089766306709906,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 자장면 필요 노동시간,39.76204719175806,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 자장면 평균 가격,6989.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2026년 경남 자장면 최저시급 구매량,1.4764183185235817,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 자장면 필요 노동시간,40.638888888888886,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 칼국수 평균 가격,6166.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2020년 경남 칼국수 최저시급 구매량,1.392972972972973,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경남 칼국수 필요 노동시간,43.07334109429569,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 칼국수 평균 가격,7692.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2025년 경남 칼국수 최저시급 구매량,1.30393332274047,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경남 칼국수 필요 노동시간,46.01462279827185,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 칼국수 평균 가격,8059.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2026년 경남 칼국수 최저시급 구매량,1.280414673485987,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경남 칼국수 필요 노동시간,46.859819121447025,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 김밥 평균 가격,2198.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2020년 경북 김밥 최저시급 구매량,3.9079007228428444,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 김밥 필요 노동시간,15.3535118354676,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 김밥 평균 가격,3316.8888888888887,원/줄,all_menu_years,05_food_raw.csv
+2025년 경북 김밥 최저시급 구매량,3.0239179954441915,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 김밥 필요 노동시간,19.84180790960452,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 김밥 평균 가격,3453.3333333333335,원/줄,all_menu_years,05_food_raw.csv
+2026년 경북 김밥 최저시급 구매량,2.988416988416988,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 김밥 필요 노동시간,20.07751937984496,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 김치찌개백반 평균 가격,6705.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2020년 경북 김치찌개백반 최저시급 구매량,1.2810697951879102,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 김치찌개백반 필요 노동시간,46.835855646100114,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 김치찌개백반 평균 가격,8538.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2025년 경북 김치찌개백반 최저시급 구매량,1.1747176097027745,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 김치찌개백반 필요 노동시간,51.0761050182785,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 김치찌개백반 평균 가격,8923.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 경북 김치찌개백반 최저시급 구매량,1.1565616944973665,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 김치찌개백반 필요 노동시간,51.877906976744185,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 자장면 평균 가격,4923.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 경북 자장면 최저시급 구매량,1.7448710136095877,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 자장면 필요 노동시간,34.386495925494756,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 자장면 평균 가격,6431.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2025년 경북 자장면 최저시급 구매량,1.5595252492096126,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 자장면 필요 노동시간,38.473246925889,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 자장면 평균 가격,6769.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2026년 경북 자장면 최저시급 구매량,1.5245724040576474,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 자장면 필요 노동시간,39.355297157622736,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 칼국수 평균 가격,6385.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 경북 칼국수 최저시급 구매량,1.3453406421299923,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 경북 칼국수 필요 노동시간,44.59837019790454,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 칼국수 평균 가격,8171.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2025년 경북 칼국수 최저시급 구매량,1.2274952406853412,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 경북 칼국수 필요 노동시간,48.88002658690595,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 칼국수 평균 가격,8385.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 경북 칼국수 최저시급 구매량,1.2307692307692308,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 경북 칼국수 필요 노동시간,48.75,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 김밥 평균 가격,2400.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 광주 김밥 최저시급 구매량,3.5791666666666666,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 김밥 필요 노동시간,16.763678696158323,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 김밥 평균 가격,3446.6666666666665,원/줄,all_menu_years,05_food_raw.csv
+2025년 광주 김밥 최저시급 구매량,2.910058027079304,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 김밥 필요 노동시간,20.61814556331007,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 김밥 평균 가격,3686.6666666666665,원/줄,all_menu_years,05_food_raw.csv
+2026년 광주 김밥 최저시급 구매량,2.7992766726943943,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 김밥 필요 노동시간,21.434108527131784,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 자장면 평균 가격,5400.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 광주 자장면 최저시급 구매량,1.5907407407407408,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 자장면 필요 노동시간,37.71827706635623,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 자장면 평균 가격,6955.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2025년 광주 자장면 최저시급 구매량,1.4420127795527156,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 자장면 필요 노동시간,41.60850780990362,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 자장면 평균 가격,7400.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 광주 자장면 최저시급 구매량,1.3945945945945946,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 자장면 필요 노동시간,43.02325581395349,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 칼국수 평균 가격,6866.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2020년 광주 칼국수 최저시급 구매량,1.2509708737864078,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 광주 칼국수 필요 노동시간,47.96274738067521,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 칼국수 평균 가격,8988.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2025년 광주 칼국수 최저시급 구매량,1.1158220024721879,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 광주 칼국수 필요 노동시간,53.772017281488864,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 칼국수 평균 가격,9244.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2026년 광주 칼국수 최저시급 구매량,1.1163461538461537,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 광주 칼국수 필요 노동시간,53.7467700258398,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 김밥 평균 가격,2213.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2020년 대구 김밥 최저시급 구매량,3.8812189366936094,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 김밥 필요 노동시간,15.45906092355452,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 김밥 평균 가격,3148.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2025년 대구 김밥 최저시급 구매량,3.1859250370579515,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 김밥 필요 노동시간,18.832834828846792,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 김밥 평균 가격,3250.0,원/줄,all_menu_years,05_food_raw.csv
+2026년 대구 김밥 최저시급 구매량,3.1753846153846155,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 김밥 필요 노동시간,18.8953488372093,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 김치찌개백반 평균 가격,6333.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 대구 김치찌개백반 최저시급 구매량,1.3563871782725407,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 김치찌개백반 필요 노동시간,44.23515715948778,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 김치찌개백반 평균 가격,8018.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2025년 대구 김치찌개백반 최저시급 구매량,1.2508487258719359,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 김치찌개백반 필요 노동시간,47.967431040212695,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 김치찌개백반 평균 가격,8583.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 대구 김치찌개백반 최저시급 구매량,1.2023767913317023,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 김치찌개백반 필요 노동시간,49.901162790697676,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 자장면 평균 가격,4944.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2020년 대구 자장면 최저시급 구매량,1.7372252932452472,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 자장면 필요 노동시간,34.53783469150175,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 자장면 평균 가격,6675.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2025년 대구 자장면 최저시급 구매량,1.5024466562364769,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 자장면 필요 노동시간,39.93486208042539,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 자장면 평균 가격,6953.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2026년 대구 자장면 최저시급 구매량,1.4841091031110685,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 자장면 필요 노동시간,40.42829457364341,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 칼국수 평균 가격,5712.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2020년 대구 칼국수 최저시급 구매량,1.503646795682194,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대구 칼국수 필요 노동시간,39.90298797050834,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 칼국수 평균 가격,7231.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2025년 대구 칼국수 최저시급 구매량,1.386976829942843,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대구 칼국수 필요 노동시간,43.259554669325354,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 칼국수 평균 가격,7509.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2026년 대구 칼국수 최저시급 구매량,1.3743101075714306,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대구 칼국수 필요 노동시간,43.658268733850136,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 김밥 평균 가격,2366.6666666666665,원/줄,all_menu_years,05_food_raw.csv
+2020년 대전 김밥 최저시급 구매량,3.6295774647887327,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 김밥 필요 노동시간,16.530849825378347,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 김밥 평균 가격,3022.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2025년 대전 김밥 최저시급 구매량,3.31875,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 김밥 필요 노동시간,18.07909604519774,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 김밥 평균 가격,3300.0,원/줄,all_menu_years,05_food_raw.csv
+2026년 대전 김밥 최저시급 구매량,3.1272727272727274,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 김밥 필요 노동시간,19.186046511627907,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 자장면 평균 가격,5288.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2020년 대전 자장면 최저시급 구매량,1.6241596638655462,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 자장면 필요 노동시간,36.94218083042297,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 자장면 평균 가격,7200.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 대전 자장면 최저시급 구매량,1.3930555555555555,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 자장면 필요 노동시간,43.070787637088735,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 자장면 평균 가격,7422.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2026년 대전 자장면 최저시급 구매량,1.3904191616766466,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 자장면 필요 노동시간,43.15245478036176,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 칼국수 평균 가격,5800.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 대전 칼국수 최저시급 구매량,1.4810344827586206,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 대전 칼국수 필요 노동시간,40.51222351571595,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 칼국수 평균 가격,8455.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2025년 대전 칼국수 최저시급 구매량,1.1862023653088043,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 대전 칼국수 필요 노동시간,50.58158856763044,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 칼국수 평균 가격,8711.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2026년 대전 칼국수 최저시급 구매량,1.1846938775510203,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 대전 칼국수 필요 노동시간,50.645994832041346,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 김밥 평균 가격,2286.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 부산 김밥 최저시급 구매량,3.757655293088364,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 김밥 필요 노동시간,15.967403958090804,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 김밥 평균 가격,3206.3333333333335,원/줄,all_menu_years,05_food_raw.csv
+2025년 부산 김밥 최저시급 구매량,3.128183802890113,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 김밥 필요 노동시간,19.180458624127617,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 김밥 평균 가격,3511.0,원/줄,all_menu_years,05_food_raw.csv
+2026년 부산 김밥 최저시급 구매량,2.9393335232127598,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 김밥 필요 노동시간,20.412790697674417,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 김치찌개백반 평균 가격,6429.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 부산 김치찌개백반 최저시급 구매량,1.3361331466791102,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 김치찌개백반 필요 노동시간,44.90570430733411,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 김치찌개백반 평균 가격,7936.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2025년 부산 김치찌개백반 최저시급 구매량,1.2637901103208826,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 김치찌개백반 필요 노동시간,47.47623795280825,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 김치찌개백반 평균 가격,8413.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2026년 부산 김치찌개백반 최저시급 구매량,1.2266568055152012,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 김치찌개백반 필요 노동시간,48.91343669250646,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 자장면 평균 가격,4881.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 부산 자장면 최저시급 구매량,1.7598852694120057,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 자장면 필요 노동시간,34.093131548311995,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 자장면 평균 가격,6684.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2025년 부산 자장면 최저시급 구매량,1.5005236124270684,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 자장면 필요 노동시간,39.986041874376866,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 자장면 평균 가격,7000.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 부산 자장면 최저시급 구매량,1.4742857142857142,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 자장면 필요 노동시간,40.69767441860465,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 칼국수 평균 가격,5786.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 부산 칼국수 최저시급 구매량,1.4846180435534049,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 부산 칼국수 필요 노동시간,40.41443538998836,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 칼국수 평균 가격,7841.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2025년 부산 칼국수 최저시급 구매량,1.27910107264818,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 부산 칼국수 필요 노동시간,46.90794283815221,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 칼국수 평균 가격,8031.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2026년 부산 칼국수 최저시급 구매량,1.2849316584583033,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 부산 칼국수 필요 노동시간,46.695090439276484,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 김밥 평균 가격,2489.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2020년 서울 김밥 최저시급 구매량,3.451031157932327,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 김밥 필요 노동시간,17.386107877376794,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 김밥 평균 가격,3601.5555555555557,원/줄,all_menu_years,05_food_raw.csv
+2025년 서울 김밥 최저시급 구매량,2.784907755907941,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 김밥 필요 노동시간,21.544699235626457,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김밥 최저시급 구매량,2.6880444534483257,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김밥 필요 노동시간,22.32105943152455,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 김치찌개백반 평균 가격,6555.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2020년 서울 김치찌개백반 최저시급 구매량,1.3103389830508474,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 김치찌개백반 필요 노동시간,45.78967792006209,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 김치찌개백반 평균 가격,8500.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 서울 김치찌개백반 최저시급 구매량,1.18,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 김치찌개백반 필요 노동시간,50.847457627118644,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김치찌개백반 최저시급 구매량,1.187830112669932,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 김치찌개백반 필요 노동시간,50.51227390180878,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 자장면 평균 가격,5166.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2020년 서울 자장면 최저시급 구매량,1.662652157082025,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 자장면 필요 노동시간,36.08692277842452,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 자장면 평균 가격,7517.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2025년 서울 자장면 최저시급 구매량,1.3342891772844176,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 자장면 필요 노동시간,44.96776337653706,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 자장면 최저시급 구매량,1.3393513778534039,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 자장면 필요 노동시간,44.79780361757106,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 칼국수 평균 가격,7217.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2020년 서울 칼국수 최저시급 구매량,1.1901169950738917,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 서울 칼국수 필요 노동시간,50.41521148622429,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 칼국수 평균 가격,9615.333333333334,원/인분,all_menu_years,05_food_raw.csv
+2025년 서울 칼국수 최저시급 구매량,1.0431255633363377,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 서울 칼국수 필요 노동시간,57.51944167497508,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 칼국수 최저시급 구매량,1.0302714334838217,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 서울 칼국수 필요 노동시간,58.237080103359176,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 김밥 평균 가격,2300.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 울산 김밥 최저시급 구매량,3.734782608695652,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 김밥 필요 노동시간,16.065192083818395,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 김밥 평균 가격,3473.3333333333335,원/줄,all_menu_years,05_food_raw.csv
+2025년 울산 김밥 최저시급 구매량,2.887715930902111,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 김밥 필요 노동시간,20.777666999002992,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 김밥 평균 가격,3522.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2026년 울산 김밥 최저시급 구매량,2.9299684542586752,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 김밥 필요 노동시간,20.478036175710592,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 김치찌개백반 평균 가격,6500.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 울산 김치찌개백반 최저시급 구매량,1.3215384615384616,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 김치찌개백반 필요 노동시간,45.40162980209546,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 김치찌개백반 평균 가격,8555.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2025년 울산 김치찌개백반 최저시급 구매량,1.1723376623376625,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 김치찌개백반 필요 노동시간,51.17979395147889,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 김치찌개백반 평균 가격,8844.444444444445,원/인분,all_menu_years,05_food_raw.csv
+2026년 울산 김치찌개백반 최저시급 구매량,1.1668341708542713,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 김치찌개백반 필요 노동시간,51.42118863049096,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 자장면 평균 가격,5300.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 울산 자장면 최저시급 구매량,1.620754716981132,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 자장면 필요 노동시간,37.019790454016295,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 자장면 평균 가격,6777.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2025년 울산 자장면 최저시급 구매량,1.4798360655737706,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 자장면 필요 노동시간,40.54503157195081,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 자장면 평균 가격,6955.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2026년 울산 자장면 최저시급 구매량,1.48370607028754,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 자장면 필요 노동시간,40.43927648578811,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 칼국수 평균 가격,6900.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 울산 칼국수 최저시급 구매량,1.2449275362318841,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 울산 칼국수 필요 노동시간,48.19557625145518,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 칼국수 평균 가격,8966.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 울산 칼국수 최저시급 구매량,1.1185873605947956,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 울산 칼국수 필요 노동시간,53.639082751744766,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 칼국수 평균 가격,9377.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2026년 울산 칼국수 최저시급 구매량,1.1004739336492892,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 울산 칼국수 필요 노동시간,54.5219638242894,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 김밥 평균 가격,2323.777777777778,원/줄,all_menu_years,05_food_raw.csv
+2020년 인천 김밥 최저시급 구매량,3.6965668929903415,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 김밥 필요 노동시간,16.231276678308113,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 김밥 평균 가격,3281.4444444444443,원/줄,all_menu_years,05_food_raw.csv
+2025년 인천 김밥 최저시급 구매량,3.0565807740493685,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 김밥 필요 노동시간,19.629777334662677,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김밥 최저시급 구매량,2.8680830039525693,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김밥 필요 노동시간,20.919896640826874,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 김치찌개백반 평균 가격,6555.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2020년 인천 김치찌개백반 최저시급 구매량,1.310316774291961,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 김치찌개백반 필요 노동시간,45.79045401629802,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 김치찌개백반 평균 가격,8148.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2025년 인천 김치찌개백반 최저시급 구매량,1.2309433550604085,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 김치찌개백반 필요 노동시간,48.743104021269524,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김치찌개백반 최저시급 구매량,1.220739961884734,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 김치찌개백반 필요 노동시간,49.15051679586563,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 자장면 평균 가격,5102.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 인천 자장면 최저시급 구매량,1.6836534692277538,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 자장면 필요 노동시간,35.63678696158324,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 자장면 평균 가격,6694.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2025년 인천 자장면 최저시급 구매량,1.4982075283808005,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 자장면 필요 노동시간,40.04785643070788,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 자장면 최저시급 구매량,1.4570097416349004,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 자장면 필요 노동시간,41.18023255813954,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 칼국수 평균 가격,6759.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2020년 인천 칼국수 최저시급 구매량,1.2708562786645405,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 인천 칼국수 필요 노동시간,47.21226232052775,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 칼국수 평균 가격,8722.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2025년 인천 칼국수 최저시급 구매량,1.149950954789233,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 인천 칼국수 필요 노동시간,52.176138251910935,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 칼국수 최저시급 구매량,1.1658967664189597,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 인천 칼국수 필요 노동시간,51.462532299741596,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 김밥 평균 가격,2111.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 전남 김밥 최저시급 구매량,4.0691615348176216,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 김밥 필요 노동시간,14.745052386495926,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 김밥 평균 가격,2746.8888888888887,원/줄,all_menu_years,05_food_raw.csv
+2025년 전남 김밥 최저시급 구매량,3.6514036081223207,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 김밥 필요 노동시간,16.432037221668327,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 김밥 평균 가격,2864.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2026년 전남 김밥 최저시급 구매량,3.603072387307006,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 김밥 필요 노동시간,16.652454780361758,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 김치찌개백반 평균 가격,6376.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2020년 전남 김치찌개백반 최저시급 구매량,1.3471222708184496,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 김치찌개백반 필요 노동시간,44.53938688397361,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 김치찌개백반 평균 가격,7852.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 전남 김치찌개백반 최저시급 구매량,1.2773815588385125,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 김치찌개백반 필요 노동시간,46.97108673978066,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 김치찌개백반 평균 가격,8185.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2026년 전남 김치찌개백반 최저시급 구매량,1.2608087746209293,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 김치찌개백반 필요 노동시간,47.588501291989665,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 자장면 평균 가격,5326.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2020년 전남 자장면 최저시급 구매량,1.6125735263443328,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 자장면 필요 노동시간,37.20760574311214,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 자장면 평균 가격,6864.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2025년 전남 자장면 최저시급 구매량,1.4611761278104212,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 자장면 필요 노동시간,41.06281156530409,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 자장면 평균 가격,7154.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2026년 전남 자장면 최저시급 구매량,1.4424152068579947,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 자장면 필요 노동시간,41.59689922480621,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 칼국수 평균 가격,7111.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 전남 칼국수 최저시급 구매량,1.2079876248066377,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전남 칼국수 필요 노동시간,49.669383003492435,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 칼국수 평균 가격,8889.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 전남 칼국수 최저시급 구매량,1.1283608954888065,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전남 칼국수 필요 노동시간,53.17447657028913,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 칼국수 평균 가격,9246.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2026년 전남 칼국수 최저시급 구매량,1.116077865897621,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전남 칼국수 필요 노동시간,53.75968992248061,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 김밥 평균 가격,2261.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2020년 전북 김밥 최저시급 구매량,3.799017199017199,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 김밥 필요 노동시간,15.793558401241755,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 김밥 평균 가격,3315.5555555555557,원/줄,all_menu_years,05_food_raw.csv
+2025년 전북 김밥 최저시급 구매량,3.0251340482573728,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 김밥 필요 노동시간,19.833831837819872,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 김밥 평균 가격,3375.5555555555557,원/줄,all_menu_years,05_food_raw.csv
+2026년 전북 김밥 최저시급 구매량,3.057274522712311,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 김밥 필요 노동시간,19.62532299741602,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 김치찌개백반 평균 가격,6911.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2020년 전북 김치찌개백반 최저시급 구매량,1.242926045016077,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 김치찌개백반 필요 노동시간,48.273185875048505,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 김치찌개백반 평균 가격,9377.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2025년 전북 김치찌개백반 최저시급 구매량,1.0695497630331754,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 김치찌개백반 필요 노동시간,56.09837155201063,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 김치찌개백반 평균 가격,9533.333333333334,원/인분,all_menu_years,05_food_raw.csv
+2026년 전북 김치찌개백반 최저시급 구매량,1.0825174825174824,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 김치찌개백반 필요 노동시간,55.42635658914729,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 자장면 평균 가격,5122.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2020년 전북 자장면 최저시급 구매량,1.6770065075921907,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 자장면 필요 노동시간,35.77803647652309,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 자장면 평균 가격,6722.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2025년 전북 자장면 최저시급 구매량,1.4920661157024793,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 자장면 필요 노동시간,40.21269524759057,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 자장면 평균 가격,7122.222222222223,원/인분,all_menu_years,05_food_raw.csv
+2026년 전북 자장면 최저시급 구매량,1.4489859594383774,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 자장면 필요 노동시간,41.40826873385013,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 칼국수 평균 가격,6966.666666666667,원/인분,all_menu_years,05_food_raw.csv
+2020년 전북 칼국수 최저시급 구매량,1.2330143540669856,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 전북 칼국수 필요 노동시간,48.66123399301513,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 칼국수 평균 가격,9127.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2025년 전북 칼국수 최저시급 구매량,1.0988435788192332,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 전북 칼국수 필요 노동시간,54.602858092389496,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 칼국수 평균 가격,9300.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 전북 칼국수 최저시급 구매량,1.1096774193548387,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 전북 칼국수 필요 노동시간,54.06976744186047,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 김밥 평균 가격,2375.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 제주 김밥 최저시급 구매량,3.616842105263158,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 김밥 필요 노동시간,16.58905704307334,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 김밥 평균 가격,3375.0,원/줄,all_menu_years,05_food_raw.csv
+2025년 제주 김밥 최저시급 구매량,2.9718518518518517,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 김밥 필요 노동시간,20.189431704885344,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 김밥 평균 가격,3625.0,원/줄,all_menu_years,05_food_raw.csv
+2026년 제주 김밥 최저시급 구매량,2.846896551724138,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 김밥 필요 노동시간,21.075581395348838,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 김치찌개백반 평균 가격,7430.555555555556,원/인분,all_menu_years,05_food_raw.csv
+2020년 제주 김치찌개백반 최저시급 구매량,1.15603738317757,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 김치찌개백반 필요 노동시간,51.90143577803647,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 김치찌개백반 평균 가격,9625.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 제주 김치찌개백반 최저시급 구매량,1.0420779220779222,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 김치찌개백반 필요 노동시간,57.57726819541376,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 김치찌개백반 평균 가격,9625.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 제주 김치찌개백반 최저시급 구매량,1.0722077922077922,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 김치찌개백반 필요 노동시간,55.9593023255814,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 자장면 평균 가격,5750.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 제주 자장면 최저시급 구매량,1.4939130434782608,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 제주 자장면 필요 노동시간,40.162980209545985,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 자장면 평균 가격,7375.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 제주 자장면 최저시급 구매량,1.36,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 제주 자장면 필요 노동시간,44.117647058823536,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 자장면 평균 가격,7625.0,원/인분,all_menu_years,05_food_raw.csv
+2026년 제주 자장면 최저시급 구매량,1.3534426229508196,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 제주 자장면 필요 노동시간,44.331395348837205,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 김밥 평균 가격,2200.0,원/줄,all_menu_years,05_food_raw.csv
+2020년 충남 김밥 최저시급 구매량,3.9045454545454548,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 김밥 필요 노동시간,15.366705471478465,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 김밥 평균 가격,3161.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2025년 충남 김밥 최저시급 구매량,3.172934973637961,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 김밥 필요 노동시간,18.909936856098373,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 김밥 평균 가격,3256.6666666666665,원/줄,all_menu_years,05_food_raw.csv
+2026년 충남 김밥 최저시급 구매량,3.168884339815763,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 김밥 필요 노동시간,18.93410852713178,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 김치찌개백반 평균 가격,6788.888888888889,원/인분,all_menu_years,05_food_raw.csv
+2020년 충남 김치찌개백반 최저시급 구매량,1.265302782324059,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 김치찌개백반 필요 노동시간,47.41948001552193,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 김치찌개백반 평균 가격,8877.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2025년 충남 김치찌개백반 최저시급 구매량,1.1297872340425532,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 김치찌개백반 필요 노동시간,53.10734463276836,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 김치찌개백반 평균 가격,9333.333333333334,원/인분,all_menu_years,05_food_raw.csv
+2026년 충남 김치찌개백반 최저시급 구매량,1.1057142857142856,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 김치찌개백반 필요 노동시간,54.26356589147287,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 자장면 평균 가격,5233.333333333333,원/인분,all_menu_years,05_food_raw.csv
+2020년 충남 자장면 최저시급 구매량,1.6414012738853505,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 자장면 필요 노동시간,36.554132712456344,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 자장면 평균 가격,6800.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 충남 자장면 최저시급 구매량,1.475,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 자장면 필요 노동시간,40.67796610169491,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 자장면 평균 가격,7027.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2026년 충남 자장면 최저시급 구매량,1.4684584980237154,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 자장면 필요 노동시간,40.85917312661499,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 칼국수 평균 가격,6700.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 충남 칼국수 최저시급 구매량,1.282089552238806,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충남 칼국수 필요 노동시간,46.798603026775325,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 칼국수 평균 가격,8866.666666666666,원/인분,all_menu_years,05_food_raw.csv
+2025년 충남 칼국수 최저시급 구매량,1.131203007518797,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충남 칼국수 필요 노동시간,53.04087736789631,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 칼국수 평균 가격,9077.777777777777,원/인분,all_menu_years,05_food_raw.csv
+2026년 충남 칼국수 최저시급 구매량,1.1368421052631579,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충남 칼국수 필요 노동시간,52.77777777777777,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 김밥 평균 가격,2111.222222222222,원/줄,all_menu_years,05_food_raw.csv
+2020년 충북 김밥 최저시급 구매량,4.068733224567128,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 김밥 필요 노동시간,14.746604578967792,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 김밥 평균 가격,3111.1111111111113,원/줄,all_menu_years,05_food_raw.csv
+2025년 충북 김밥 최저시급 구매량,3.223928571428571,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 김밥 필요 노동시간,18.610834164174147,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 김밥 평균 가격,3214.4444444444443,원/줄,all_menu_years,05_food_raw.csv
+2026년 충북 김밥 최저시급 구매량,3.210508123055652,줄/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 김밥 필요 노동시간,18.688630490956072,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 김치찌개백반 평균 가격,7143.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 충북 김치찌개백반 최저시급 구매량,1.2025759484810303,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 김치찌개백반 필요 노동시간,49.892898719441206,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 김치찌개백반 평균 가격,8777.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2025년 충북 김치찌개백반 최저시급 구매량,1.142687156636877,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 김치찌개백반 필요 노동시간,52.50780990362246,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 김치찌개백반 평균 가격,9349.333333333334,원/인분,all_menu_years,05_food_raw.csv
+2026년 충북 김치찌개백반 최저시급 구매량,1.1038220193953223,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 김치찌개백반 필요 노동시간,54.356589147286826,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 자장면 평균 가격,5143.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 충북 자장면 최저시급 구매량,1.6702313824615982,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 자장면 필요 노동시간,35.923166472642606,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 자장면 평균 가격,6508.111111111111,원/인분,all_menu_years,05_food_raw.csv
+2025년 충북 자장면 최저시급 구매량,1.5411537739231387,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 자장면 필요 노동시간,38.93187105350614,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 자장면 평균 가격,6936.444444444444,원/인분,all_menu_years,05_food_raw.csv
+2026년 충북 자장면 최저시급 구매량,1.4877939386172871,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 자장면 필요 노동시간,40.328165374677,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 칼국수 평균 가격,6357.0,원/인분,all_menu_years,05_food_raw.csv
+2020년 충북 칼국수 최저시급 구매량,1.351266320591474,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 충북 칼국수 필요 노동시간,44.40279394644936,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 칼국수 평균 가격,8405.0,원/인분,all_menu_years,05_food_raw.csv
+2025년 충북 칼국수 최저시급 구매량,1.1933372992266509,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2025년 충북 칼국수 필요 노동시간,50.27916251246261,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 칼국수 평균 가격,8777.555555555555,원/인분,all_menu_years,05_food_raw.csv
+2026년 충북 칼국수 최저시급 구매량,1.175725967746019,인분/시간,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2026년 충북 칼국수 필요 노동시간,51.03229974160206,분,all_menu_years,01_minimum_raw.csv + 05_food_raw.csv
+2020년 김밥 최장과 최단 시간 차이,3.485448195576252,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2021년 김밥 최장과 최단 시간 차이,4.233180428134558,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2022년 김밥 최장과 최단 시간 차이,5.7569141193595375,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2023년 김밥 최장과 최단 시간 차이,5.677061677061674,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2024년 김밥 최장과 최단 시간 차이,5.031778228532794,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2025년 김밥 최장과 최단 시간 차이,5.112662013958129,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2026년 김밥 최장과 최단 시간 차이,5.668604651162791,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2020년 김치찌개백반 최장과 최단 시간 차이,9.293752425300731,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2021년 김치찌개백반 최장과 최단 시간 차이,7.867737003058103,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2022년 김치찌개백반 최장과 최단 시간 차이,8.903202328966522,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2023년 김치찌개백반 최장과 최단 시간 차이,9.751905751905745,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2024년 김치찌개백반 최장과 최단 시간 차이,12.568627450980387,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2025년 김치찌개백반 최장과 최단 시간 차이,13.846460618145564,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2026년 김치찌개백반 최장과 최단 시간 차이,14.297803617571063,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2020년 자장면 최장과 최단 시간 차이,6.069848661233991,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2021년 자장면 최장과 최단 시간 차이,6.13532110091743,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2022년 자장면 최장과 최단 시간 차이,6.034206695778742,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2023년 자장면 최장과 최단 시간 차이,5.894663894663893,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2024년 자장면 최장과 최단 시간 차이,7.514536849222445,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2025년 자장면 최장과 최단 시간 차이,6.494516450648057,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2026년 자장면 최장과 최단 시간 차이,5.442506459948326,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2020년 칼국수 최장과 최단 시간 차이,13.356616220411333,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2021년 칼국수 최장과 최단 시간 차이,12.926605504587158,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2022년 칼국수 최장과 최단 시간 차이,14.072052401746717,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2023년 칼국수 최장과 최단 시간 차이,18.709632709632714,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2024년 칼국수 최장과 최단 시간 차이,17.661933739012852,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2025년 칼국수 최장과 최단 시간 차이,16.8102359587903,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+2026년 칼국수 최장과 최단 시간 차이,16.66149870801032,분,minute-ranges,01_minimum_raw.csv + 05_food_raw.csv
+김밥 2025→2026 노동시간 감소 지역 수,3.0,곳,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+김치찌개백반 2025→2026 노동시간 감소 지역 수,3.0,곳,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+자장면 2025→2026 노동시간 감소 지역 수,3.0,곳,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+칼국수 2025→2026 노동시간 감소 지역 수,7.0,곳,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김밥 가격 변화율,1.326462765957448,%,minute-change,05_food_raw.csv
+2025→2026 강원 김밥 전년 가격 고정 시 노동시간,19.43152454780362,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김밥 시급 변화분,-0.5618287257091765,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김밥 가격 변화분,0.25775193798449436,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김밥 실제 시간 변화,-0.30407678772468216,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김치찌개백반 가격 변화율,4.737767663184034,%,minute-change,05_food_raw.csv
+2025→2026 강원 김치찌개백반 전년 가격 고정 시 노동시간,49.95865633074935,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김치찌개백반 시급 변화분,-1.4444676306996342,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김치찌개백반 가격 변화분,2.366925064599485,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 김치찌개백반 실제 시간 변화,0.9224574338998508,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 자장면 가격 변화율,3.995104039167696,%,minute-change,05_food_raw.csv
+2025→2026 강원 자장면 전년 가격 고정 시 노동시간,39.583333333333336,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 자장면 시급 변화분,-1.144483217015619,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 자장면 가격 변화분,1.581395348837205,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 자장면 실제 시간 변화,0.43691213182158606,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 칼국수 가격 변화율,2.098004159521305,%,minute-change,05_food_raw.csv
+2025→2026 강원 칼국수 전년 가격 고정 시 노동시간,53.11434108527132,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 칼국수 시급 변화분,-1.5357087651773327,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 칼국수 가격 변화분,1.1143410852713203,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 강원 칼국수 실제 시간 변화,-0.4213676799060124,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김밥 가격 변화율,4.652624960704177,%,minute-change,05_food_raw.csv
+2025→2026 경기 김밥 전년 가격 고정 시 노동시간,20.54909560723514,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김밥 시급 변화분,-0.5941413485641256,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김밥 가격 변화분,0.956072351421188,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김밥 실제 시간 변화,0.36193100285706237,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김치찌개백반 가격 변화율,2.937041087330128,%,minute-change,05_food_raw.csv
+2025→2026 경기 김치찌개백반 전년 가격 고정 시 노동시간,49.620155038759684,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김치찌개백반 시급 변화분,-1.43468045475975,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김치찌개백반 가격 변화분,1.457364341085281,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 김치찌개백반 실제 시간 변화,0.022683886325530978,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 자장면 가격 변화율,2.6425884123401078,%,minute-change,05_food_raw.csv
+2025→2026 경기 자장면 전년 가격 고정 시 노동시간,42.92635658914729,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 자장면 시급 변화분,-1.2411409183302737,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 자장면 가격 변화분,1.1343669250645974,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 자장면 실제 시간 변화,-0.10677399326567638,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 칼국수 가격 변화율,3.545398974937708,%,minute-change,05_food_raw.csv
+2025→2026 경기 칼국수 전년 가격 고정 시 노동시간,54.95348837209303,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 칼국수 시급 변화분,-1.588884509262904,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 칼국수 가격 변화분,1.94832041343669,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경기 칼국수 실제 시간 변화,0.359435904173786,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김밥 가격 변화율,3.6107979456344808,%,minute-change,05_food_raw.csv
+2025→2026 경남 김밥 전년 가격 고정 시 노동시간,20.627906976744185,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김밥 시급 변화분,-0.5964200421989858,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김밥 가격 변화분,0.7448320413436704,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김밥 실제 시간 변화,0.14841199914468461,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김치찌개백반 가격 변화율,4.109589041095885,%,minute-change,05_food_raw.csv
+2025→2026 경남 김치찌개백반 전년 가격 고정 시 노동시간,48.9967700258398,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김치찌개백반 시급 변화분,-1.4166563616643586,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김치찌개백반 가격 변화분,2.013565891472858,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 김치찌개백반 실제 시간 변화,0.5969095298084994,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 자장면 가격 변화율,5.160308916452139,%,minute-change,05_food_raw.csv
+2025→2026 경남 자장면 전년 가격 고정 시 노동시간,38.64470284237726,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 자장면 시급 변화분,-1.1173443493808008,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 자장면 가격 변화분,1.9941860465116292,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 자장면 실제 시간 변화,0.8768416971308284,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 칼국수 가격 변화율,4.781233298184273,%,minute-change,05_food_raw.csv
+2025→2026 경남 칼국수 전년 가격 고정 시 노동시간,44.72157622739018,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 칼국수 시급 변화분,-1.2930465708816712,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 칼국수 가격 변화분,2.1382428940568445,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경남 칼국수 실제 시간 변화,0.8451963231751733,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김밥 가격 변화율,4.113627227656447,%,minute-change,05_food_raw.csv
+2025→2026 경북 김밥 전년 가격 고정 시 노동시간,19.28423772609819,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김밥 시급 변화분,-0.5575701835063285,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김밥 가격 변화분,0.7932816537467708,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김밥 실제 시간 변화,0.23571147024044237,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김치찌개백반 가격 변화율,4.5065327156316615,%,minute-change,05_food_raw.csv
+2025→2026 경북 김치찌개백반 전년 가격 고정 시 노동시간,49.640826873385016,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김치찌개백반 시급 변화분,-1.4352781448934806,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김치찌개백반 가격 변화분,2.237080103359169,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 김치찌개백반 실제 시간 변화,0.8018019584656884,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 자장면 가격 변화율,5.250246186272323,%,minute-change,05_food_raw.csv
+2025→2026 경북 자장면 전년 가격 고정 시 노동시간,37.3921188630491,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 자장면 시급 변화분,-1.0811280628399018,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 자장면 가격 변화분,1.9631782945736376,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 자장면 실제 시간 변화,0.8820502317337358,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 칼국수 가격 변화율,2.6176230622790397,%,minute-change,05_food_raw.csv
+2025→2026 경북 칼국수 전년 가격 고정 시 노동시간,47.50645994832041,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 칼국수 시급 변화분,-1.3735666385855367,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 칼국수 가격 변화분,1.243540051679588,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 경북 칼국수 실제 시간 변화,-0.1300265869059487,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김밥 가격 변화율,6.963249516441006,%,minute-change,05_food_raw.csv
+2025→2026 광주 김밥 전년 가격 고정 시 노동시간,20.03875968992248,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김밥 시급 변화분,-0.5793858733875901,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김밥 가격 변화분,1.3953488372093048,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김밥 실제 시간 변화,0.8159629638217147,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김치찌개백반 가격 변화율,5.984042553191493,%,minute-change,05_food_raw.csv
+2025→2026 광주 김치찌개백반 전년 가격 고정 시 노동시간,48.57881136950903,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김치찌개백반 시급 변화분,-1.4045718142729484,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김치찌개백반 가격 변화분,2.9069767441860535,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 김치찌개백반 실제 시간 변화,1.502404929913105,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 자장면 가격 변화율,6.38977635782747,%,minute-change,05_food_raw.csv
+2025→2026 광주 자장면 전년 가격 고정 시 노동시간,40.43927648578811,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 자장면 시급 변화분,-1.1692313241155077,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 자장면 가격 변화분,2.583979328165377,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 자장면 실제 시간 변화,1.4147480040498692,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 칼국수 가격 변화율,2.8430160692212825,%,minute-change,05_food_raw.csv
+2025→2026 광주 칼국수 전년 가격 고정 시 노동시간,52.26098191214471,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 칼국수 시급 변화분,-1.5110353693441567,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 칼국수 가격 변화분,1.4857881136950937,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 광주 칼국수 실제 시간 변화,-0.02524725564906305,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김밥 가격 변화율,3.232865109056249,%,minute-change,05_food_raw.csv
+2025→2026 대구 김밥 전년 가격 고정 시 노동시간,18.303617571059434,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김밥 시급 변화분,-0.5292172577873586,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김밥 가격 변화분,0.5917312661498677,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김밥 실제 시간 변화,0.06251400836250909,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김치찌개백반 가격 변화율,7.039228456219604,%,minute-change,05_food_raw.csv
+2025→2026 대구 김치찌개백반 전년 가격 고정 시 노동시간,46.61950904392765,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김치찌개백반 시급 변화분,-1.347921996285045,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김치찌개백반 가격 변화분,3.2816537467700257,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 김치찌개백반 실제 시간 변화,1.9337317504849807,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 자장면 가격 변화율,4.162644386005798,%,minute-change,05_food_raw.csv
+2025→2026 대구 자장면 전년 가격 고정 시 노동시간,38.812661498708,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 자장면 시급 변화분,-1.1222005817173866,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 자장면 가격 변화분,1.6156330749354098,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 자장면 실제 시간 변화,0.4934324932180232,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 칼국수 가격 변화율,3.8396533710282066,%,minute-change,05_food_raw.csv
+2025→2026 대구 칼국수 전년 가격 고정 시 노동시간,42.04392764857881,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 칼국수 시급 변화분,-1.2156270207465454,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 칼국수 가격 변화분,1.6143410852713274,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대구 칼국수 실제 시간 변화,0.398714064524782,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김밥 가격 변화율,9.191176470588246,%,minute-change,05_food_raw.csv
+2025→2026 대전 김밥 전년 가격 고정 시 노동시간,17.57105943152455,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김밥 시급 변화분,-0.5080366136731911,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김밥 가격 변화분,1.614987080103358,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김밥 실제 시간 변화,1.1069504664301668,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김치찌개백반 가격 변화율,4.699453551912591,%,minute-change,05_food_raw.csv
+2025→2026 대전 김치찌개백반 전년 가격 고정 시 노동시간,59.10852713178294,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김치찌개백반 시급 변화분,-1.7090202261432808,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김치찌개백반 가격 변화분,2.7777777777777857,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 김치찌개백반 실제 시간 변화,1.068757551634505,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 자장면 가격 변화율,3.0864197530864335,%,minute-change,05_food_raw.csv
+2025→2026 대전 자장면 전년 가격 고정 시 노동시간,41.86046511627907,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 자장면 시급 변화분,-1.2103225208096617,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 자장면 가격 변화분,1.291989664082685,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 자장면 실제 시간 변화,0.08166714327302316,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 칼국수 가격 변화율,3.0223390275952777,%,minute-change,05_food_raw.csv
+2025→2026 대전 칼국수 전년 가격 고정 시 노동시간,49.160206718346245,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 칼국수 시급 변화분,-1.4213818492841952,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 칼국수 가격 변화분,1.4857881136951008,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 대전 칼국수 실제 시간 변화,0.06440626441090558,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김밥 가격 변화율,9.502027237758593,%,minute-change,05_food_raw.csv
+2025→2026 부산 김밥 전년 가격 고정 시 노동시간,18.641472868217054,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김밥 시급 변화분,-0.5389857559105629,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김밥 가격 변화분,1.771317829457363,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김밥 실제 시간 변화,1.2323320735468002,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김치찌개백반 가격 변화율,6.0060480483843826,%,minute-change,05_food_raw.csv
+2025→2026 부산 김치찌개백반 전년 가격 고정 시 노동시간,46.1421188630491,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김치찌개백반 시급 변화분,-1.3341190897591488,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김치찌개백반 가격 변화분,2.7713178294573595,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 김치찌개백반 실제 시간 변화,1.4371987396982107,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 자장면 가격 변화율,4.722485413653832,%,minute-change,05_food_raw.csv
+2025→2026 부산 자장면 전년 가격 고정 시 노동시간,38.8624031007752,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 자장면 시급 변화분,-1.1236387736016695,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 자장면 가격 변화분,1.8352713178294522,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 자장면 실제 시간 변화,0.7116325442277827,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 칼국수 가격 변화율,2.4244399416207374,%,minute-change,05_food_raw.csv
+2025→2026 부산 칼국수 전년 가격 고정 시 노동시간,45.58979328165375,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 칼국수 시급 변화분,-1.3181495564984615,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 칼국수 가격 변화분,1.1052971576227364,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 부산 칼국수 실제 시간 변화,-0.21285239887572516,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김밥 가격 변화율,6.599000431912128,%,minute-change,05_food_raw.csv
+2025→2026 서울 김밥 전년 가격 고정 시 노동시간,20.939276485788113,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김밥 시급 변화분,-0.6054227498383433,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김밥 가격 변화분,1.3817829457364361,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김밥 실제 시간 변화,0.7763601958980928,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김치찌개백반 가격 변화율,2.213071895424834,%,minute-change,05_food_raw.csv
+2025→2026 서울 김치찌개백반 전년 가격 고정 시 노동시간,49.41860465116279,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김치찌개백반 시급 변화분,-1.4288529759558557,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김치찌개백반 가격 변화분,1.0936692506459949,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 김치찌개백반 실제 시간 변화,-0.33518372530986085,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 자장면 가격 변화율,2.5024388801844655,%,minute-change,05_food_raw.csv
+2025→2026 서울 자장면 전년 가격 고정 시 노동시간,43.70413436692507,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 자장면 시급 변화분,-1.2636290096119893,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 자장면 가격 변화분,1.0936692506459949,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 자장면 실제 시간 변화,-0.16995975896599447,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 칼국수 가격 변화율,4.175044489126156,%,minute-change,05_food_raw.csv
+2025→2026 서울 칼국수 전년 가격 고정 시 노동시간,55.9031007751938,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 칼국수 시급 변화분,-1.616340899781278,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 칼국수 가격 변화분,2.333979328165377,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 서울 칼국수 실제 시간 변화,0.7176384283840989,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김밥 가격 변화율,1.407549584133072,%,minute-change,05_food_raw.csv
+2025→2026 울산 김밥 전년 가격 고정 시 노동시간,20.1937984496124,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김밥 시급 변화분,-0.5838685493905906,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김밥 가격 변화분,0.28423772609819054,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김밥 실제 시간 변화,-0.2996308232924001,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김치찌개백반 가격 변화율,3.376623376623389,%,minute-change,05_food_raw.csv
+2025→2026 울산 김치찌개백반 전년 가격 고정 시 노동시간,49.74160206718346,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김치찌개백반 시급 변화분,-1.4381918842954349,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김치찌개백반 가격 변화분,1.6795865633075024,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 김치찌개백반 실제 시간 변화,0.24139467901206757,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 자장면 가격 변화율,2.622950819672143,%,minute-change,05_food_raw.csv
+2025→2026 울산 자장면 전년 가격 고정 시 노동시간,39.40568475452196,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 자장면 시급 변화분,-1.1393468174288515,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 자장면 가격 변화분,1.0335917312661564,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 자장면 실제 시간 변화,-0.10575508616269502,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 칼국수 가격 변화율,4.5848822800495626,%,minute-change,05_food_raw.csv
+2025→2026 울산 칼국수 전년 가격 고정 시 노동시간,52.13178294573643,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 칼국수 시급 변화분,-1.5072998060083336,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 칼국수 가격 변화분,2.390180878552968,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 울산 칼국수 실제 시간 변화,0.8828810725446345,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김밥 가격 변화율,9.653607828530797,%,minute-change,05_food_raw.csv
+2025→2026 인천 김밥 전년 가격 고정 시 노동시간,19.078165374677003,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김밥 시급 변화분,-0.5516119599856744,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김밥 가격 변화분,1.8417312661498713,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김밥 실제 시간 변화,1.290119306164197,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김치찌개백반 가격 변화율,3.7513295333678753,%,minute-change,05_food_raw.csv
+2025→2026 인천 김치찌개백반 전년 가격 고정 시 노동시간,47.3733850129199,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김치찌개백반 시급 변화분,-1.3697190083496267,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김치찌개백반 가격 변화분,1.7771317829457303,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 김치찌개백반 실제 시간 변화,0.4074127745961036,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 자장면 가격 변화율,5.800637323242386,%,minute-change,05_food_raw.csv
+2025→2026 인천 자장면 전년 가격 고정 시 노동시간,38.92248062015504,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 자장면 시급 변화분,-1.125375810552839,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 자장면 가격 변화분,2.2577519379844944,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 자장면 실제 시간 변화,1.1323761274316553,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 칼국수 가격 변화율,1.4840953387941225,%,minute-change,05_food_raw.csv
+2025→2026 인천 칼국수 전년 가격 고정 시 노동시간,50.70994832041344,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 칼국수 시급 변화분,-1.466189931497496,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 칼국수 가격 변화분,0.7525839793281577,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 인천 칼국수 실제 시간 변화,-0.7136059521693383,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김밥 가격 변화율,4.271499069654561,%,minute-change,05_food_raw.csv
+2025→2026 전남 김밥 전년 가격 고정 시 노동시간,15.970284237726096,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김밥 시급 변화분,-0.4617529839422314,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김밥 가격 변화분,0.6821705426356619,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김밥 실제 시간 변화,0.2204175586934305,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김치찌개백반 가격 변화율,4.243787853059389,%,minute-change,05_food_raw.csv
+2025→2026 전남 김치찌개백반 전년 가격 고정 시 노동시간,45.651162790697676,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김치찌개백반 시급 변화분,-1.319923949082984,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김치찌개백반 가격 변화분,1.9373385012919897,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 김치찌개백반 실제 시간 변화,0.6174145522090058,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 자장면 가격 변화율,4.229592580002928,%,minute-change,05_food_raw.csv
+2025→2026 전남 자장면 전년 가격 고정 시 노동시간,39.90891472868217,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 자장면 시급 변화분,-1.153896836621918,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 자장면 가격 변화분,1.687984496124038,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 자장면 실제 시간 변화,0.53408765950212,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 칼국수 가격 변화율,4.0236997037536915,%,minute-change,05_food_raw.csv
+2025→2026 전남 칼국수 전년 가격 고정 시 노동시간,51.68023255813954,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 칼국수 시급 변화분,-1.4942440121495935,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 칼국수 가격 변화분,2.0794573643410743,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전남 칼국수 실제 시간 변화,0.5852133521914809,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김밥 가격 변화율,1.8096514745308268,%,minute-change,05_food_raw.csv
+2025→2026 전북 김밥 전년 가격 고정 시 노동시간,19.276485788113696,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김밥 시급 변화분,-0.557346049706176,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김밥 가격 변화분,0.3488372093023244,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김밥 실제 시간 변화,-0.20850884040385154,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김치찌개백반 가격 변화율,1.65876777251186,%,minute-change,05_food_raw.csv
+2025→2026 전북 김치찌개백반 전년 가격 고정 시 노동시간,54.5219638242894,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김치찌개백반 시급 변화분,-1.5764077277212323,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김치찌개백반 가격 변화분,0.9043927648578887,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 김치찌개백반 실제 시간 변화,-0.6720149628633436,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 자장면 가격 변화율,5.950413223140494,%,minute-change,05_food_raw.csv
+2025→2026 전북 자장면 전년 가격 고정 시 노동시간,39.082687338501295,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 자장면 시급 변화분,-1.1300079090892723,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 자장면 가격 변화분,2.3255813953488342,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 자장면 실제 시간 변화,1.195573486259562,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 칼국수 가격 변화율,1.8867924528301883,%,minute-change,05_food_raw.csv
+2025→2026 전북 칼국수 전년 가격 고정 시 노동시간,53.06847545219638,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 칼국수 시급 변화분,-1.5343826401931153,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 칼국수 가격 변화분,1.0012919896640895,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 전북 칼국수 실제 시간 변화,-0.5330906505290258,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김밥 가격 변화율,7.407407407407418,%,minute-change,05_food_raw.csv
+2025→2026 제주 김밥 전년 가격 고정 시 노동시간,19.622093023255815,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김밥 시급 변화분,-0.5673386816295292,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김밥 가격 변화분,1.4534883720930232,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김밥 실제 시간 변화,0.886149690463494,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김치찌개백반 가격 변화율,0.0,%,minute-change,05_food_raw.csv
+2025→2026 제주 김치찌개백반 전년 가격 고정 시 노동시간,55.9593023255814,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김치찌개백반 시급 변화분,-1.6179658698323607,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김치찌개백반 가격 변화분,0.0,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 김치찌개백반 실제 시간 변화,-1.6179658698323607,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 자장면 가격 변화율,3.3898305084745672,%,minute-change,05_food_raw.csv
+2025→2026 제주 자장면 전년 가격 고정 시 노동시간,42.877906976744185,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 자장면 시급 변화분,-1.2397400820793507,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 자장면 가격 변화분,1.4534883720930196,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 자장면 실제 시간 변화,0.2137482900136689,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 칼국수 가격 변화율,3.319502074688807,%,minute-change,05_food_raw.csv
+2025→2026 제주 칼국수 전년 가격 고정 시 노동시간,58.38178294573643,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 칼국수 시급 변화분,-1.6880076823792223,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 칼국수 가격 변화분,1.9379844961240238,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 제주 칼국수 실제 시간 변화,0.24997681374480152,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김밥 가격 변화율,3.0228471001757296,%,minute-change,05_food_raw.csv
+2025→2026 충남 김밥 전년 가격 고정 시 노동시간,18.37855297157623,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김밥 시급 변화분,-0.5313838845221426,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김밥 가격 변화분,0.55555555555555,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김밥 실제 시간 변화,0.02417167103340745,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김치찌개백반 가격 변화율,5.131414267834811,%,minute-change,05_food_raw.csv
+2025→2026 충남 김치찌개백반 전년 가격 고정 시 노동시간,51.614987080103354,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김치찌개백반 시급 변화분,-1.4923575526650055,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김치찌개백반 가격 변화분,2.648578811369518,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 김치찌개백반 실제 시간 변화,1.1562212587045124,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 자장면 가격 변화율,3.349673202614367,%,minute-change,05_food_raw.csv
+2025→2026 충남 자장면 전년 가격 고정 시 노동시간,39.53488372093023,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 자장면 시급 변화분,-1.1430823807646817,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 자장면 가격 변화분,1.324289405684759,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 자장면 실제 시간 변화,0.18120702492007723,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 칼국수 가격 변화율,2.3809523809523725,%,minute-change,05_food_raw.csv
+2025→2026 충남 칼국수 전년 가격 고정 시 노동시간,51.55038759689923,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 칼국수 시급 변화분,-1.4904897709970797,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 칼국수 가격 변화분,1.227390180878544,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충남 칼국수 실제 시간 변화,-0.2630995901185358,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김밥 가격 변화율,3.321428571428564,%,minute-change,05_food_raw.csv
+2025→2026 충북 김밥 전년 가격 고정 시 노동시간,18.087855297157624,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김밥 시급 변화분,-0.5229788670165227,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김밥 가격 변화분,0.600775193798448,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김밥 실제 시간 변화,0.07779632678192527,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김치찌개백반 가격 변화율,6.514088964277587,%,minute-change,05_food_raw.csv
+2025→2026 충북 김치찌개백반 전년 가격 고정 시 노동시간,51.03229974160206,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김치찌개백반 시급 변화분,-1.4755101620203988,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김치찌개백반 가격 변화분,3.324289405684766,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 김치찌개백반 실제 시간 변화,1.8487792436643673,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 자장면 가격 변화율,6.5815307394191835,%,minute-change,05_food_raw.csv
+2025→2026 충북 자장면 전년 가격 고정 시 노동시간,37.837855297157624,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 자장면 시급 변화분,-1.0940157563485187,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 자장면 가격 변화분,2.490310077519375,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 자장면 실제 시간 변화,1.3962943211708563,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 칼국수 가격 변화율,4.432546764492029,%,minute-change,05_food_raw.csv
+2025→2026 충북 칼국수 전년 가격 고정 시 노동시간,48.866279069767444,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 칼국수 시급 변화분,-1.4128834426951684,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 칼국수 가격 변화분,2.166020671834616,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2025→2026 충북 칼국수 실제 시간 변화,0.7531372291394476,분,minute-change,01_minimum_raw.csv + 05_food_raw.csv
+2020년 김밥 14개 지역 시간 차이,3.4838960031043857,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2026년 김밥 14개 지역 시간 차이,2.8165374677002575,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2020년 김치찌개백반 14개 지역 시간 차이,7.666278618548695,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2026년 김치찌개백반 14개 지역 시간 차이,7.045865633074939,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2020년 자장면 14개 지역 시간 차이,6.069848661233991,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2026년 자장면 14개 지역 시간 차이,4.003229974160206,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2020년 칼국수 14개 지역 시간 차이,10.000776096235924,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2026년 칼국수 14개 지역 시간 차이,11.541989664082692,분,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+2026년 칼국수 대구 최단·제주 최장,9.0,개월,regional-check,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 서울에서 김밥 구입",22.32105943152455,분,work-buy,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 경기에서 김밥 구입",21.50516795865633,분,work-buy,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 인천에서 김밥 구입",20.919896640826874,분,work-buy,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 서울에서 김밥 구입",19.004482578445124,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 경기에서 김밥 구입",18.30982042185738,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 인천에서 김밥 구입",17.811511701454776,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 서울에서 김밥 구입",18.351922668366264,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 경기에서 김밥 구입",17.681113235606542,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 인천에서 김밥 구입",17.199915020182708,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 서울에서 김밥 구입",19.18012767138496,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 경기에서 김밥 구입",18.47904524007771,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 인천에서 김밥 구입",17.976131001942825,분,work-buy,03_living_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 가격,9111.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 강원 칼국수 최저시급·지역 가격,54.5024925224327,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 지역 환산시급·지역 가격,25.03214105123719,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 지역 환산시급·공통 가격,24.437315177283413,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 공통 환산시급·지역 가격,23.08121562690402,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 최저시급 노동시간 순위,12.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 칼국수 환산시급 노동시간 순위,14.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 가격,3367.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 강원 김밥 최저시급·지역 가격,20.141575274177466,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 지역 환산시급·지역 가격,9.250710012020154,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 지역 환산시급·공통 가격,9.107841903726406,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 공통 환산시급·지역 가격,8.529739108307083,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 최저시급 노동시간 순위,10.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김밥 환산시급 노동시간 순위,14.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 가격,6833.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 강원 자장면 최저시급·지역 가격,40.875373878364904,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 지역 환산시급·지역 가격,18.773418922522634,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 지역 환산시급·공통 가격,18.652530523197154,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 공통 환산시급·지역 가격,17.310278386415888,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 최저시급 노동시간 순위,11.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 자장면 환산시급 노동시간 순위,14.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 가격,8556.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 강원 김치찌개백반 최저시급·지역 가격,51.18245264207378,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 지역 환산시급·지역 가격,23.507298741563538,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 지역 환산시급·공통 가격,23.477076641732168,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 공통 환산시급·지역 가격,21.67521467498527,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 최저시급 노동시간 순위,10.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 강원 김치찌개백반 환산시급 노동시간 순위,13.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 가격,9414.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경기 칼국수 최저시급·지역 가격,56.31505483549352,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 지역 환산시급·지역 가격,21.704147940261464,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 지역 환산시급·공통 가격,20.506431257133585,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 공통 환산시급·지역 가격,23.848816146600203,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 최저시급 노동시간 순위,14.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 칼국수 환산시급 노동시간 순위,11.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 가격,3538.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 경기 김밥 최저시급·지역 가격,21.164506480558327,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 지역 환산시급·지역 가격,8.156923243323249,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 지역 환산시급·공통 가격,7.642792694069126,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 공통 환산시급·지역 가격,8.962939401600968,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 최저시급 노동시간 순위,14.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김밥 환산시급 노동시간 순위,7.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 가격,7276.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경기 자장면 최저시급·지역 가격,43.52542372881356,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 지역 환산시급·지역 가격,16.77495011826454,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 지역 환산시급·공통 가격,15.652162775274599,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 공통 환산시급·지역 가격,18.432545812902386,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 최저시급 노동시간 순위,13.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 자장면 환산시급 노동시간 순위,8.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 가격,8552.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경기 김치찌개백반 최저시급·지역 가격,51.15852442671984,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 지역 환산시급·지역 가격,19.716791287987682,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 지역 환산시급·공통 가격,19.70065266088105,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 공통 환산시급·지역 가격,21.66508133479126,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경기 김치찌개백반 환산시급 노동시간 순위,4.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 가격,7692.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경남 칼국수 최저시급·지역 가격,46.013958125623134,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 지역 환산시급·지역 가격,19.73501473045255,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 지역 환산시급·공통 가격,22.820214316173974,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 공통 환산시급·지역 가격,19.486413193079326,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 최저시급 노동시간 순위,2.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 칼국수 환산시급 노동시간 순위,4.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 가격,3546.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 경남 김밥 최저시급·지역 가격,21.2123629112662,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 지역 환산시급·지역 가격,9.097811002884132,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 지역 환산시급·공통 가격,8.505144803880683,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 공통 환산시급·지역 가격,8.983206081988987,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 최저시급 노동시간 순위,15.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김밥 환산시급 노동시간 순위,12.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 가격,6615.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경남 자장면 최저시급·지역 가격,39.57128614157527,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 지역 환산시급·지역 가격,16.971804789644256,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 지역 환산시급·공통 가격,17.4182286798027,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 공통 환산시급·지역 가격,16.758011345842398,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 최저시급 노동시간 순위,5.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 자장면 환산시급 노동시간 순위,9.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 가격,8385.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경남 김치찌개백반 최저시급·지역 가격,50.15952143569292,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 지역 환산시급·지역 가격,21.5130133274629,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 지역 환산시급·공통 가격,21.923518054045378,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 공통 환산시급·지역 가격,21.242014381691384,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 최저시급 노동시간 순위,5.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경남 김치찌개백반 환산시급 노동시간 순위,10.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 가격,8154.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경북 칼국수 최저시급·지역 가격,48.77766699900299,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 지역 환산시급·지역 가격,19.874352055408913,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 지역 환산시급·공통 가격,21.679227907387123,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 공통 환산시급·지역 가격,20.656813985487364,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 최저시급 노동시간 순위,4.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 칼국수 환산시급 노동시간 순위,5.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 가격,3277.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 경북 김밥 최저시급·지역 가격,19.60319042871386,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 지역 환산시급·지역 가격,7.9872763901858,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 지역 환산시급·공통 가격,8.079896622967937,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 공통 환산시급·지역 가격,8.30173895394188,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 최저시급 노동시간 순위,7.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김밥 환산시급 노동시간 순위,6.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 가격,6500.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경북 자장면 최저시급·지역 가격,38.88334995014955,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 지역 환산시급·지역 가격,15.84293455483909,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 지역 환산시급·공통 가격,16.547335798892707,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 공통 환산시급·지역 가격,16.46667781526464,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 최저시급 노동시간 순위,3.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 자장면 환산시급 노동시간 순위,4.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 가격,8538.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 경북 김치찌개백반 최저시급·지역 가격,51.074775672981055,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 지역 환산시급·지역 가격,20.81030388141787,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 지역 환산시급·공통 가격,20.82736550324616,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 공통 환산시급·지역 가격,21.62961464411223,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 최저시급 노동시간 순위,8.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 경북 김치찌개백반 환산시급 노동시간 순위,8.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 가격,7250.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대구 칼국수 최저시급·지역 가격,43.36989032901296,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 지역 환산시급·지역 가격,19.357237773059236,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 지역 환산시급·공통 가격,23.747993292755222,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 공통 환산시급·지역 가격,18.366679101641328,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 최저시급 노동시간 순위,1.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 칼국수 환산시급 노동시간 순위,2.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 가격,3167.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 대구 김밥 최저시급·지역 가격,18.94516450648056,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 지역 환산시급·지역 가격,8.455775452038427,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 지역 환산시급·공통 가격,8.850930098991912,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 공통 환산시급·지역 가격,8.023072098606633,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 최저시급 노동시간 순위,5.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김밥 환산시급 노동시간 순위,11.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 가격,6583.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대구 자장면 최저시급·지역 가격,39.37986041874377,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 지역 환산시급·지역 가격,17.576371897937786,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 지역 환산시급·공통 가격,18.126384447075743,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 공통 환산시급·지역 가격,16.676944624290325,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 최저시급 노동시간 순위,4.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 자장면 환산시급 노동시간 순위,11.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 가격,7833.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대구 김치찌개백반 최저시급·지역 가격,46.85742771684945,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 지역 환산시급·지역 가격,20.913826686396273,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 지역 환산시급·공통 가격,22.81484093390223,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 공통 환산시급·지역 가격,19.84361343491814,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 최저시급 노동시간 순위,1.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대구 김치찌개백반 환산시급 노동시간 순위,9.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 가격,8500.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대전 칼국수 최저시급·지역 가격,50.847457627118644,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 지역 환산시급·지역 가격,21.265467298268284,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 지역 환산시급·공통 가격,22.25243516287615,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 공통 환산시급·지역 가격,21.533347912269143,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 최저시급 노동시간 순위,6.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 칼국수 환산시급 노동시간 순위,8.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 가격,3000.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 대전 김밥 최저시급·지역 가격,17.94616151545364,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 지역 환산시급·지역 가격,7.50545904644763,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 지역 환산시급·공통 가격,8.29353224632463,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 공통 환산시급·지역 가격,7.600005145506756,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 최저시급 노동시간 순위,2.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김밥 환산시급 노동시간 순위,5.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 가격,7400.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대전 자장면 최저시급·지역 가격,44.267198404785645,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 지역 환산시급·지역 가격,18.513465647904155,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 지역 환산시급·공통 가격,16.98485382211099,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 공통 환산시급·지역 가격,18.746679358916666,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 최저시급 노동시간 순위,15.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 자장면 환산시급 노동시간 순위,13.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 가격,10200.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 대전 김치찌개백반 최저시급·지역 가격,61.016949152542374,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 지역 환산시급·지역 가격,25.518560757921943,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 지역 환산시급·공통 가격,21.378049183965,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 공통 환산시급·지역 가격,25.84001749472297,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 최저시급 노동시간 순위,16.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 대전 김치찌개백반 환산시급 노동시간 순위,14.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 가격,7786.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 부산 칼국수 최저시급·지역 가격,46.57627118644068,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 지역 환산시급·지역 가격,19.981831473913413,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 지역 환산시급·공통 가격,22.82666324745991,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 공통 환산시급·지역 가격,19.724546687638536,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 최저시급 노동시간 순위,3.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 칼국수 환산시급 노동시간 순위,6.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 가격,3186.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 부산 김밥 최저시급·지역 가격,19.058823529411764,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 지역 환산시급·지역 가격,8.176485368082217,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 지역 환산시급·공통 가격,8.507548334963134,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 공통 환산시급·지역 가격,8.071205464528175,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 최저시급 노동시간 순위,6.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김밥 환산시급 노동시간 순위,8.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 가격,6429.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 부산 자장면 최저시급·지역 가격,38.45862412761715,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 지역 환산시급·지역 가격,16.49925437269321,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 지역 환산시급·공통 가격,17.42315102445391,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 공통 환산시급·지역 가격,16.28681102682098,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 최저시급 노동시간 순위,1.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 자장면 환산시급 노동시간 순위,6.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 가격,7857.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 부산 김치찌개백반 최저시급·지역 가격,47.00099700897308,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 지역 환산시급·지역 가격,20.16404442467733,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 지역 환산시급·공통 가격,21.92971358137556,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 공통 환산시급·지역 가격,19.904413476082194,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 최저시급 노동시간 순위,2.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 부산 김치찌개백반 환산시급 노동시간 순위,5.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 가격,9615.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 서울 칼국수 최저시급·지역 가격,57.51744765702891,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 지역 환산시급·지역 가격,19.433860825612488,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 지역 환산시급·공통 가격,17.977584515175277,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 공통 환산시급·지역 가격,24.358016491349154,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 최저시급 노동시간 순위,15.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 칼국수 환산시급 노동시간 순위,3.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 가격,3623.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 서울 김밥 최저시급·지역 가격,21.67298105682951,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 지역 환산시급·지역 가격,7.322816200852215,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 지역 환산시급·공통 가격,6.700285869672949,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 공통 환산시급·지역 가격,9.178272880723659,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 최저시급 노동시간 순위,16.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김밥 환산시급 노동시간 순위,3.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 가격,7500.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 서울 자장면 최저시급·지역 가격,44.8654037886341,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 지역 환산시급·지역 가격,15.15901780468993,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 지역 환산시급·공통 가격,13.721942916805324,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 공통 환산시급·지역 가격,19.00001286376689,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 최저시급 노동시간 순위,16.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 자장면 환산시급 노동시간 순위,2.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 가격,8500.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 서울 김치찌개백반 최저시급·지역 가격,50.847457627118644,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 지역 환산시급·지역 가격,17.180220178648586,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 지역 환산시급·공통 가격,17.271174285476725,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 공통 환산시급·지역 가격,21.533347912269143,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 최저시급 노동시간 순위,7.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 서울 김치찌개백반 환산시급 노동시간 순위,1.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 가격,8900.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 울산 칼국수 최저시급·지역 가격,53.240279162512465,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 지역 환산시급·지역 가격,18.91619674741276,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 지역 환산시급·공통 가격,18.90450696290593,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 공통 환산시급·지역 가격,22.546681931670044,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 칼국수 환산시급 노동시간 순위,1.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 가격,3460.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 울산 김밥 최저시급·지역 가격,20.69790628115653,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 지역 환산시급·지역 가격,7.353937162477319,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 지역 환산시급·공통 가격,7.045751934570033,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 공통 환산시급·지역 가격,8.765339267817792,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 최저시급 노동시간 순위,12.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김밥 환산시급 노동시간 순위,4.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 가격,6800.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 울산 자장면 최저시급·지역 가격,40.67796610169491,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 지역 환산시급·지역 가격,14.452824481169298,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 지역 환산시급·공통 가격,14.429444912155642,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 공통 환산시급·지역 가격,17.226678329815314,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 자장면 환산시급 노동시간 순위,1.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 가격,8600.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 울산 김치찌개백반 최저시급·지역 가격,51.445663010967095,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 지역 환산시급·지역 가격,18.278572137949407,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 지역 환산시급·공통 가격,18.161674292881123,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 공통 환산시급·지역 가격,21.786681417119368,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 최저시급 노동시간 순위,11.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 울산 김치찌개백반 환산시급 노동시간 순위,2.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 가격,8667.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 인천 칼국수 최저시급·지역 가격,51.846460618145564,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 지역 환산시급·지역 가격,21.617907724482066,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 지역 환산시급·공통 가격,22.18535597731692,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 공통 환산시급·지역 가격,21.95641486536902,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 최저시급 노동시간 순위,7.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 칼국수 환산시급 노동시간 순위,10.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 가격,3300.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 인천 김밥 최저시급·지역 가격,19.740777666999,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 지역 환산시급·지역 가격,8.231117513648416,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 지역 환산시급·공통 가격,8.268531684165,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 공통 환산시급·지역 가격,8.360005660057432,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 최저시급 노동시간 순위,8.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김밥 환산시급 노동시간 순위,9.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 가격,6667.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 인천 자장면 최저시급·지역 가격,39.88235294117647,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 지역 환산시급·지역 가격,16.62935165560424,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 지역 환산시급·공통 가격,16.93365357580579,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 공통 환산시급·지역 가격,16.889744768364515,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 최저시급 노동시간 순위,6.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 자장면 환산시급 노동시간 순위,7.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 가격,8167.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 인천 김치찌개백반 최저시급·지역 가격,48.85543369890329,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 지역 환산시급·지역 가격,20.37076870726261,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 지역 환산시급·공통 가격,21.31360580428052,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 공통 환산시급·지역 가격,20.689747341117894,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 최저시급 노동시간 순위,4.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 인천 김치찌개백반 환산시급 노동시간 순위,7.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 가격,8900.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 광주 칼국수 최저시급·지역 가격,53.240279162512465,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 지역 환산시급·지역 가격,24.385112945306098,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 지역 환산시급·공통 가격,24.370043493485966,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 공통 환산시급·지역 가격,22.546681931670044,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 칼국수 환산시급 노동시간 순위,13.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 가격,3460.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 광주 김밥 최저시급·지역 가격,20.69790628115653,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 지역 환산시급·지역 가격,9.480055145029112,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 지역 환산시급·공통 가격,9.082769597043788,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 공통 환산시급·지역 가격,8.765339267817792,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 최저시급 노동시간 순위,12.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김밥 환산시급 노동시간 순위,15.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 가격,6900.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 광주 자장면 최저시급·지역 가격,41.27617148554337,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 지역 환산시급·지역 가격,18.90531228343956,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 지역 환산시급·공통 가격,18.601183346705966,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 공통 환산시급·지역 가격,17.48001183466554,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 최저시급 노동시간 순위,12.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 자장면 환산시급 노동시간 순위,15.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 가격,8400.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 광주 김치찌개백반 최저시급·지역 가격,50.24925224327019,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 지역 환산시급·지역 가격,23.015162779839464,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 지역 환산시급·공통 가격,23.412448327824787,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 공통 환산시급·지역 가격,21.280014407418918,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 최저시급 노동시간 순위,6.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 광주 김치찌개백반 환산시급 노동시간 순위,11.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 가격,8889.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전남 칼국수 최저시급·지역 가격,53.17447657028913,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 지역 환산시급·지역 가격,21.59461248757792,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 지역 환산시급·공통 가격,21.607973987035866,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 공통 환산시급·지역 가격,22.51881524613652,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 최저시급 노동시간 순위,8.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 칼국수 환산시급 노동시간 순위,9.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 가격,2722.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 전남 김밥 최저시급·지역 가격,16.283150548354936,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 지역 환산시급·지역 가격,6.612727549914174,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 지역 환산시급·공통 가격,8.053340127834492,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 공통 환산시급·지역 가격,6.895738002023131,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 최저시급 노동시간 순위,1.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김밥 환산시급 노동시간 순위,1.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 가격,6778.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전남 자장면 최저시급·지역 가격,40.54636091724826,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 지역 환산시급·지역 가격,16.466226059264613,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 지역 환산시급·공통 가격,16.492949058180503,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 공통 환산시급·지역 가격,17.170944958748265,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 최저시급 노동시간 순위,8.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 자장면 환산시급 노동시간 순위,5.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 가격,7889.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전남 김치찌개백반 최저시급·지역 가격,47.192422731804584,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 지역 환산시급·지역 가격,19.165248949769627,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 지역 환산시급·공통 가격,20.758911430571867,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 공통 환산시급·지역 가격,19.985480197634267,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 최저시급 노동시간 순위,3.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전남 김치찌개백반 환산시급 노동시간 순위,3.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 가격,9150.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전북 칼국수 최저시급·지역 가격,54.7357926221336,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 지역 환산시급·지역 가격,25.08176611666645,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 지역 환산시급·공통 가격,24.38139548903713,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 공통 환산시급·지역 가격,23.180015693795607,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 최저시급 노동시간 순위,13.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 칼국수 환산시급 노동시간 순위,15.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 가격,3330.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 전북 김밥 최저시급·지역 가격,19.92023928215354,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 지역 환산시급·지역 가격,9.128118160491724,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 지역 환산시급·공통 가격,9.08700051112014,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 공통 환산시급·지역 가격,8.4360057115125,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김밥 환산시급 노동시간 순위,13.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 가격,6700.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전북 자장면 최저시급·지역 가격,40.07976071784646,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 지역 환산시급·지역 가격,18.36588338597434,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 지역 환산시급·공통 가격,18.609848105579072,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 공통 환산시급·지역 가격,16.97334482496509,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 최저시급 노동시간 순위,7.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 자장면 환산시급 노동시간 순위,12.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 가격,9400.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 전북 김치찌개백반 최저시급·지역 가격,56.23130608175474,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 지역 환산시급·지역 가격,25.76706027285952,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 지역 환산시급·공통 가격,23.423354258679215,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 공통 환산시급·지역 가격,23.81334945592117,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 최저시급 노동시간 순위,14.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 전북 김치찌개백반 환산시급 노동시간 순위,15.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 가격,10125.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 제주 칼국수 최저시급·지역 가격,60.56829511465603,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 지역 환산시급·지역 가격,28.950488171377224,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 지역 환산시급·공통 가격,25.432110324969354,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 공통 환산시급·지역 가격,25.650017366085304,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 최저시급 노동시간 순위,16.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 칼국수 환산시급 노동시간 순위,16.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 가격,3375.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 제주 김밥 최저시급·지역 가격,20.189431704885344,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 지역 환산시급·지역 가격,9.650162723792407,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 지역 환산시급·공통 가격,9.478604275369431,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 공통 환산시급·지역 가격,8.5500057886951,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 최저시급 노동시간 순위,11.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김밥 환산시급 노동시간 순위,16.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 가격,7375.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 제주 자장면 최저시급·지역 가격,44.11764705882353,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 지역 환산시급·지역 가격,21.087392618657486,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 지역 환산시급·공통 가격,19.41183843905975,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 공통 환산시급·지역 가격,18.68334598270411,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 최저시급 노동시간 순위,14.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 자장면 환산시급 노동시간 순위,16.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 가격,9625.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 제주 김치찌개백반 최저시급·지역 가격,57.57726819541376,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 지역 환산시급·지역 가격,27.520834434519088,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 지역 환산시급·공통 가격,24.43278236290552,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 공통 환산시급·지역 가격,24.38334984183418,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 최저시급 노동시간 순위,15.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 제주 김치찌개백반 환산시급 노동시간 순위,16.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 가격,8900.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충남 칼국수 최저시급·지역 가격,53.240279162512465,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 지역 환산시급·지역 가격,20.06288144997226,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 지역 환산시급·공통 가격,20.050483040087443,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 공통 환산시급·지역 가격,22.546681931670044,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 칼국수 환산시급 노동시간 순위,7.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 가격,3150.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 충남 김밥 최저시급·지역 가격,18.84346959122632,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 지역 환산시급·지역 가격,7.1009074794845635,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 지역 환산시급·공통 가격,7.472859776028993,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 공통 환산시급·지역 가격,7.980005402782094,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 최저시급 노동시간 순위,4.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김밥 환산시급 노동시간 순위,2.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 가격,6800.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충남 자장면 최저시급·지역 가격,40.67796610169491,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 지역 환산시급·지역 가격,15.328943130315883,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 지역 환산시급·공통 가격,15.304146310546255,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 공통 환산시급·지역 가격,17.226678329815314,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 최저시급 노동시간 순위,9.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 자장면 환산시급 노동시간 순위,3.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 가격,8950.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충남 김치찌개백반 최저시급·지역 가격,53.53938185443669,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 지역 환산시급·지역 가격,20.175594267106934,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 지역 환산시급·공통 가격,19.26262044831606,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 공통 환산시급·지역 가격,22.673348684095156,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 최저시급 노동시간 순위,13.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충남 김치찌개백반 환산시급 노동시간 순위,6.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 가격,8429.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충북 칼국수 최저시급·지역 가격,50.42273180458624,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 지역 환산시급·지역 가격,22.264990602681983,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 지역 환산시급·공통 가격,23.49459709521354,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 공통 환산시급·지역 가격,21.353481123825485,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 최저시급 노동시간 순위,5.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 칼국수 환산시급 노동시간 순위,12.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 가격,3143.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 충북 김밥 최저시급·지역 가격,18.80159521435693,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 지역 환산시급·지역 가격,8.302155114987482,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 지역 환산시급·공통 가격,8.75648877065972,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 공통 환산시급·지역 가격,7.962272057442579,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 최저시급 노동시간 순위,3.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김밥 환산시급 노동시간 순위,10.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 가격,6429.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충북 자장면 최저시급·지역 가격,38.45862412761715,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 지역 환산시급·지역 가격,16.982041118121067,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 지역 환산시급·공통 가격,17.932972025342032,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 공통 환산시급·지역 가격,16.28681102682098,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 최저시급 노동시간 순위,1.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 자장면 환산시급 노동시간 순위,10.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 가격,8857.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 충북 김치찌개백반 최저시급·지역 가격,52.983050847457626,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 지역 환산시급·지역 가격,23.39554179237802,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 지역 환산시급·공통 가격,22.571401672786518,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 공통 환산시급·지역 가격,22.43774852458445,분,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 최저시급 노동시간 순위,12.0,위,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 충북 김치찌개백반 환산시급 노동시간 순위,12.0,위,april-scenarios,04_regional_wage_raw.csv + 05_food_raw.csv
+2025년 4월 김밥 공통 가격,3315.0,원/줄,april-scenarios,05_food_raw.csv
+2025년 4월 김밥 최저시급·공통 가격,19.83050847457627,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 김치찌개백반 공통 가격,8545.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 김치찌개백반 최저시급·공통 가격,51.11665004985045,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 자장면 공통 가격,6789.0,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 자장면 최저시급·공통 가격,40.612163509471586,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 칼국수 공통 가격,8894.5,원/인분,april-scenarios,05_food_raw.csv
+2025년 4월 칼국수 최저시급·공통 가격,53.2073778664008,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
+2025년 4월 16개 지역 환산시급 중앙값,23684.19449116016,원/시간,april-scenarios,04_regional_wage_raw.csv
