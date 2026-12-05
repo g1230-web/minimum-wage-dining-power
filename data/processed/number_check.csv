@@ -2069,3 +2069,39 @@
 2025년 4월 칼국수 공통 가격,8894.5,원/인분,april-scenarios,05_food_raw.csv
 2025년 4월 칼국수 최저시급·공통 가격,53.2073778664008,분,april-scenarios,01_minimum_raw.csv + 05_food_raw.csv
 2025년 4월 16개 지역 환산시급 중앙값,23684.19449116016,원/시간,april-scenarios,04_regional_wage_raw.csv
+"2026년 전국 최저시급 적용, 서울에서 자장면 구입",44.79780361757106,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 경기에서 자장면 구입",44.06072351421189,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 인천에서 자장면 구입",41.18023255813954,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 서울에서 자장면 구입",38.14151747655584,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 경기에서 자장면 구입",37.51395649423865,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 인천에서 자장면 구입",35.06146357561257,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 서울에서 자장면 구입",36.831846186530704,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 경기에서 자장면 구입",36.225833864457194,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 인천에서 자장면 구입",33.85755258126195,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 서울에서 자장면 구입",38.49403275048571,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 경기에서 자장면 구입",37.86067166250347,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 인천에서 자장면 구입",35.385512073272274,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 서울에서 칼국수 구입",58.23708010335917,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 경기에서 칼국수 구입",56.90180878552971,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 인천에서 칼국수 구입",51.462532299741596,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 서울에서 칼국수 구입",49.58391771856007,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 경기에서 칼국수 구입",48.4470478233369,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 인천에서 칼국수 구입",43.81596677941863,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 서울에서 칼국수 구입",47.881346930104094,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 경기에서 칼국수 구입",46.78351391544508,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 인천에서 칼국수 구입",42.311451030380276,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 서울에서 칼국수 구입",50.04218706633361,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 경기에서 칼국수 구입",48.894809880655004,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 인천에서 칼국수 구입",44.220927005273374,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 서울에서 김치찌개백반 구입",50.51227390180879,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 경기에서 김치찌개백반 구입",51.07751937984496,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 전국 최저시급 적용, 인천에서 김치찌개백반 구입",49.150516795865634,분,work-buy-all,01_minimum_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 서울에서 김치찌개백반 구입",43.00690262079586,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 경기에서 김치찌개백반 구입",43.48816104281825,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 서울 생활시급 적용, 인천에서 김치찌개백반 구입",41.84748233094079,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 서울에서 김치찌개백반 구입",41.53016783513915,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 경기에서 김치찌개백반 구입",41.9949012109624,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 경기 생활시급 적용, 인천에서 김치찌개백반 구입",40.410558742298704,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 서울에서 김치찌개백반 구입",43.404385234526785,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 경기에서 김치찌개백반 구입",43.890091590341385,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv
+"2026년 인천 생활시급 적용, 인천에서 김치찌개백반 구입",42.234249236747154,분,work-buy-all,03_living_raw.csv + 05_food_raw.csv

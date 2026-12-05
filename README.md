@@ -12,12 +12,12 @@
 
 | 보고서 | 계산 셀 ID | 확인할 결과 |
 |---|---|---|
-| 표 1. 서울·전남 김밥 | all_menu_years | [2026년 평균가격, 구매량, 분](data/processed/menu_jan_sep.csv) |
+| 표 1. 네 메뉴의 지역 격차 | minute-ranges | [메뉴별·연도별 지역 격차](data/processed/regional_minute_ranges.csv) |
 | [그림 1. 16개 시도의 한 끼](figures/regional_extremes.png) | minute-ranges, show-gaps, regional-check | [최단·최장 시간](data/processed/regional_minute_ranges.csv) · [두 지역 제외](data/processed/regional_robustness.csv) |
 | [그림 2. 2020년 대비 구매량 변화](figures/menu_heatmap.png) | all_menu_changes | [메뉴별 변화율](data/processed/menu_changes_2020_2026.csv) |
 | 표 2. 2025년 가격에 2026년 시급을 적용한 경우 | minute-change | [지역별 임금 변화와 가격 변화](data/processed/minute_changes_2025_2026.csv) |
 | [그림 3. 한 시간이 넘는 달](figures/figure_hour.png) | hour | [월별 분](data/processed/monthly_minutes.csv) |
-| 표 3. 받는 시급과 구매 지역을 따로 바꾼 김밥값 | work-buy | [시급 4종 × 구매지 3곳](data/processed/work_buy_gimbap.csv) |
+| 표 3. 받는 시급과 구매 지역을 따로 바꾼 네 메뉴 | work-buy-all | [시급 4종 × 메뉴 4종 × 구매지 3곳](data/processed/work_buy_all.csv) |
 | [그림 4. 같은 지역에서 생활시급을 받고 식사할 때](figures/menu_time_ranks.png) | menu_ranks | [시급별 메뉴 순위](data/processed/menu_time_ranks.csv) |
 | [그림 5. 서울과 제주의 시급·가격 비교](figures/wage_scenarios.png) | april-scenarios, show-wages | [2025년 4월 임금과 가격을 맞춘 비교](data/processed/april_scenarios.csv) |
 | [보완 그림. 전국 외식 구매력](figures/figure1_national.png) | national | [전국과 시도의 1~9월 평균 지수](data/processed/purchasing_jan_sep.csv) |
